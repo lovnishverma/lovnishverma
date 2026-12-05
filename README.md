@@ -179,6 +179,27 @@ class LovnishVerma:
 <div align="center">
 
 
+<!-- Flagship Institutional Project -->
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### 🚀 [Mission RAFTAAR — Statewide EdTech, LMS & Innovation Portal](https://github.com/lovnishverma/mission-raftaar-portal-showcase)
+**Flagship Portal for Department of School Education, Govt. of Punjab (Implemented by NIELIT Ropar)** &nbsp;·&nbsp; [🌐 Live Portal](https://missionraftaar.org/)
+
+`PHP 8` `MySQL (PDO)` `Vanilla JS/CSS` `PWA` `81,800+ LOC` `RBAC (6 Tiers)` `Zero-Dependency`
+
+- Architected and led end-to-end engineering of a statewide **81,800+ LOC / 236+ file** educational technology platform serving **425 Government Schools** (`356` PM SHRI + `69` GSSS) across **all 23 districts of Punjab** (`2L+` students impacted).
+- Built a full-stack **Learning Management System**, proctored assessments, DISC profiling, predictive talent pipeline, community forums/blogs/helpdesk, and portable `.zip` course backup/restore engine with zero external framework overhead.
+- Engineered the **Digital Innovation Fair (Tech Fair) & Live Judging Engine** featuring multi-judge rubric scoring, deterministic tie-breaking, Projector/TV Kiosk Mode, District/State Gazette exports, and strict DNO-governed **zero-autodeclaration** winner controls.
+- Hardened statewide scalability and security using 100% PDO prepared statements, CSRF validation, Admin Preview Mode sandbox isolation, and `O(1)` bulk hydration maps eliminating `N+1` query bottlenecks.
+
+[![Mission RAFTAAR Showcase](https://lovnish-github-readme-stats.vercel.app/api/pin/?username=lovnishverma&repo=mission-raftaar-portal-showcase&theme=react&hide_border=true&bg_color=0A0A0A&title_color=00D9FF&text_color=C9D1D9&icon_color=FF6B35)](https://github.com/lovnishverma/mission-raftaar-portal-showcase)
+
+</td>
+</tr>
+</table>
+
 <!-- Project Row -->
 <table>
 <tr>
