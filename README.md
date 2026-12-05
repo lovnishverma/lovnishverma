@@ -8,30 +8,57 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=900&height=44&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Engineer+%7C+Ex-NIELIT+Ropar;GenAI+%C2%B7+Computer+Vision+%C2%B7+Edge+AI+%C2%B7+IoT;4+Published+%2B+2+Accepted+Research+Papers" alt="System Engineer at IIT Ropar. AI/ML and Full-Stack Engineer. Ex-NIELIT Ropar." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=950&height=48&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Engineer+%7C+Ex-NIELIT+Ropar;425+Schools+%C2%B7+800%2B+Students+%C2%B7+400%2B+Officials+Impacted;6+Peer-Reviewed+Research+Works+(4+Published+%C2%B7+2+Accepted)" alt="System Engineer at IIT Ropar | AI/ML and Full-Stack Engineer | Ex-NIELIT Ropar" />
 
 <br/>
 
 I build reliable software systems, applied AI/ML pipelines and full-stack platforms, from edge devices to cloud.<br/>
-My work spans Generative AI, Computer Vision, Edge AI/IoT, e-Governance platforms and Blockchain verification.
+Explore my portfolio, research, case studies and live demos at **[lovnishverma.in](https://www.lovnishverma.in)**.
 
+<br/>
+
+<!-- Big Achievements & Role Badges (no minor awards in top hero) -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Now-System%20Engineer%20%40%20IIT%20Ropar-00D9FF?style=flat-square&labelColor=0D1117" alt="Now: System Engineer at IIT Ropar" />
-  <img src="https://img.shields.io/badge/Before-Project%20Engineer%20(AI%2FML)%20%40%20NIELIT-58A6FF?style=flat-square&labelColor=0D1117" alt="Before: Project Engineer (AI/ML) at NIELIT Ropar" />
-  <img src="https://img.shields.io/badge/Research-4%20Published%20%C2%B7%202%20Accepted-6A0DAD?style=flat-square&labelColor=0D1117" alt="Research: 4 published and 2 accepted papers" />
-  <img src="https://img.shields.io/badge/Paranox%202.0-2nd%20Runner%20Up-FF6B35?style=flat-square&labelColor=0D1117" alt="Paranox 2.0 National Hackathon, 2nd Runner Up" />
-  <img src="https://img.shields.io/badge/Focus-GenAI%20%C2%B7%20CV%20%C2%B7%20Edge%20AI%20%C2%B7%20Full--Stack-238636?style=flat-square&labelColor=0D1117" alt="Focus: GenAI, Computer Vision, Edge AI, Full-Stack" />
+  <img src="https://img.shields.io/badge/Now-System%20Engineer%20%40%20IIT%20Ropar-00D9FF?style=for-the-badge&labelColor=0A0A0A" alt="Now: System Engineer at IIT Ropar" />
+  <img src="https://img.shields.io/badge/Statewide%20Impact-425%20Schools%20%C2%B7%202L%2B%20Students-58A6FF?style=for-the-badge&labelColor=0A0A0A" alt="Statewide Impact: 425 Schools and 2L+ Students" />
+  <img src="https://img.shields.io/badge/Research-4%20Published%20%C2%B7%202%20Accepted-6A0DAD?style=for-the-badge&logo=academia&logoColor=white&labelColor=0A0A0A" alt="Research: 4 Published and 2 Accepted Papers" />
+  <img src="https://img.shields.io/badge/Ex--NIELIT%20Ropar-800%2B%20Students%20%C2%B7%20400%2B%20Officials-FF6B35?style=for-the-badge&labelColor=0A0A0A" alt="Ex-NIELIT Ropar: 800+ Students and 400+ Officials Trained" />
 </p>
 
+<!-- Social & Professional Links -->
 <p align="center">
-  <a href="https://www.lovnishverma.in">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/lovnishverma">LinkedIn</a> ·
-  <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en">Google Scholar</a> ·
-  <a href="https://orcid.org/0009-0009-3992-030X">ORCID</a> ·
-  <a href="https://huggingface.co/lovnishverma">Hugging Face</a> ·
-  <a href="https://www.kaggle.com/lovnishverma">Kaggle</a> ·
-  <a href="https://www.youtube.com/@lovnishverma">YouTube</a> ·
-  <a href="https://medium.com/@lovnishverma">Medium</a>
+  <a href="https://www.lovnishverma.in">
+    <img src="https://img.shields.io/badge/Portfolio-lovnishverma.in-00D9FF?style=flat-square&logo=google-chrome&logoColor=00D9FF&labelColor=0A0A0A" alt="Portfolio: lovnishverma.in" />
+  </a>
+  <a href="https://www.linkedin.com/in/lovnishverma">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A0A0A" alt="LinkedIn" />
+  </a>
+  <a href="https://huggingface.co/lovnishverma">
+    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" alt="Hugging Face" />
+  </a>
+  <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white&labelColor=0A0A0A" alt="Google Scholar" />
+  </a>
+  <a href="https://orcid.org/0009-0009-3992-030X">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=0A0A0A" alt="ORCID" />
+  </a>
+  <a href="https://www.kaggle.com/lovnishverma">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white&labelColor=0A0A0A" alt="Kaggle" />
+  </a>
+  <a href="https://www.youtube.com/@lovnishverma">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white&labelColor=0A0A0A" alt="YouTube" />
+  </a>
+  <a href="https://medium.com/@lovnishverma">
+    <img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white&labelColor=0A0A0A" alt="Medium" />
+  </a>
+</p>
+
+<!-- GitHub Stats Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lovnishverma&label=Profile%20Views&color=00D9FF&style=flat-square&labelColor=0A0A0A" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/lovnishverma?label=Followers&style=flat-square&color=00D9FF&labelColor=0A0A0A" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/lovnishverma?label=Stars&style=flat-square&color=FF6B35&labelColor=0A0A0A" alt="GitHub Stars" />
+  <img src="https://img.shields.io/badge/Location-Ropar%20%2F%20Chandigarh%2C%20India-00D9FF?style=flat-square&labelColor=0A0A0A" alt="Location: Ropar / Chandigarh, India" />
 </p>
 
 <p align="center">
@@ -40,12 +67,12 @@ My work spans Generative AI, Computer Vision, Edge AI/IoT, e-Governance platform
     <a href="#about">About</a> ·
     <a href="#featured-projects">Featured</a> ·
     <a href="#projects-by-category">All Projects</a> ·
-    <a href="#tech-stack">Tech Stack</a> ·
+    <a href="#technical-architecture">Tech Stack</a> ·
     <a href="#research--publications">Research</a> ·
     <a href="#experience">Experience</a> ·
     <a href="#education">Education</a> ·
     <a href="#github-analytics">Stats</a> ·
-    <a href="#contact">Contact</a>
+    <a href="#lets-build-together">Contact</a>
   </sub>
 </p>
 
@@ -53,7 +80,7 @@ My work spans Generative AI, Computer Vision, Edge AI/IoT, e-Governance platform
 
 ---
 
-## At a Glance
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> At a Glance
 
 | Area | Impact | Context |
 | :--- | :--- | :--- |
@@ -61,16 +88,17 @@ My work spans Generative AI, Computer Vision, Edge AI/IoT, e-Governance platform
 | **Capacity building** | **800+ students · 400+ officials** | AI/ML and Digital India training across 19+ Govt. Polytechnics, at NIELIT Ropar |
 | **Research** | **4 published · 2 accepted** | Springer LNNS, Springer book chapter, IJDT, NICEDT-2027 (oral) |
 | **Open source** | **200+ public repositories** | GenAI, Computer Vision, Edge IoT, Blockchain and full-stack tools |
-| **Hackathon** | **2nd Runner Up of 1,552 teams** | Paranox 2.0 National Hackathon with *SmartLane AI* |
+| **National Hackathon** | **2nd Runner Up of 1,552 teams** | Paranox 2.0 National Hackathon with *SmartLane AI* |
 
 ---
 
-## About
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt=""> About
 
 ```python
 class LovnishVerma:
     role       = "System Engineer, IIT Ropar (Dec 2026 – Present)"
-    previously = "Project Engineer (AI/ML), NIELIT Ropar (Dec 2024 – Nov 2026)"
+    previously = "Project Engineer (AI/ML), NIELIT Ropar (Dec 2024 – 30 Nov 2026)"
+    portfolio  = "https://www.lovnishverma.in"
     focus      = ["GenAI & LLMs", "Computer Vision", "Edge AI & IoT", "Full-Stack", "Blockchain"]
     contact    = "princelv84@gmail.com"
 
@@ -86,7 +114,7 @@ class LovnishVerma:
 
 ---
 
-## Featured Projects
+## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="34" alt=""> Featured Projects
 
 ### 🚀 Mission RAFTAAR — Statewide EdTech, LMS and Innovation Portal
 **Built at NIELIT Ropar for the Dept. of School Education, Govt. of Punjab** · [Repo](https://github.com/lovnishverma/mission-raftaar-portal-showcase) · [Live portal](https://missionraftaar.org/)  
@@ -116,7 +144,7 @@ class LovnishVerma:
 
 ---
 
-## Projects by Category
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt=""> Projects by Category
 
 <details open>
 <summary><strong>Generative AI & LLMs</strong> (3)</summary>
@@ -176,16 +204,42 @@ class LovnishVerma:
 
 ---
 
-## Tech Stack
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="32" alt=""> Technical Architecture
 
-| Domain | Technologies |
-| :--- | :--- |
-| **AI / ML & Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square) |
-| **GenAI & LLMs** | ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-4B2E83?style=flat-square) ![RAG](https://img.shields.io/badge/RAG%20%2F%20ChromaDB-6A0DAD?style=flat-square) ![LoRA](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-0057A8?style=flat-square) |
-| **Backend & Web** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-444444?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PHP](https://img.shields.io/badge/PHP%208-777BB4?style=flat-square&logo=php&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| **Systems, Cloud & Edge** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![NVIDIA Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white) ![ESP8266](https://img.shields.io/badge/ESP8266%2F32-E7352C?style=flat-square&logo=espressif&logoColor=white) |
-| **Blockchain & Languages** | ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) |
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="22" alt=""> AI / ML & Generative AI
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="Python, TensorFlow, PyTorch" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white&labelColor=0A0A0A" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white&labelColor=0A0A0A" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&logo=xgboost&logoColor=white&labelColor=0A0A0A" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white&labelColor=0A0A0A" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&labelColor=0A0A0A" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LlamaIndex-000000?style=flat-square&logo=llamaindex&logoColor=white&labelColor=0A0A0A" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-6A0DAD?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/LoRA%2FQLoRA-0057A8?style=flat-square&logo=weightsandbiases&logoColor=white&labelColor=0A0A0A" alt="LoRA/QLoRA" />
+</p>
+
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="22" alt=""> Full-Stack & Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flask,django,fastapi,react,nextjs,nodejs,js,ts,php,mongodb,postgresql,mysql,redis,sqlite" alt="Full-Stack and Database Icons" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white&labelColor=0A0A0A" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Gradio-FF7C00?style=flat-square&logo=gradio&logoColor=white&labelColor=0A0A0A" alt="Gradio" />
+  <img src="https://img.shields.io/badge/ChromaDB-1A1A1A?style=flat-square&logo=chromadb&logoColor=white&labelColor=0A0A0A" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white&labelColor=0A0A0A" alt="Apache Spark" />
+</p>
+
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="22" alt=""> Cloud, Edge, Blockchain & Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github,linux,cpp,java" alt="Cloud, Edge and Language Icons" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white&labelColor=0A0A0A" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white&labelColor=0A0A0A" alt="NVIDIA Jetson" />
+  <img src="https://img.shields.io/badge/ESP32%2F8266-E87922?style=flat-square&logo=espressif&logoColor=white&labelColor=0A0A0A" alt="ESP32/8266" />
+  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white&labelColor=0A0A0A" alt="Ethereum" />
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white&labelColor=0A0A0A" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Web3.js-F16822?style=flat-square&logo=web3dotjs&logoColor=white&labelColor=0A0A0A" alt="Web3.js" />
+</p>
 
 ```mermaid
 flowchart LR
@@ -197,7 +251,7 @@ flowchart LR
 
 ---
 
-## Research & Publications
+## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="32" alt=""> Research & Publications
 
 **4 published · 2 accepted.**
 
@@ -214,7 +268,7 @@ flowchart LR
 
 ---
 
-## Experience
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Experience
 
 **System Engineer — IIT Ropar** · *Dec 2026 – Present*
 - Software development, systems engineering and testing for institute platforms and workflows.
@@ -234,7 +288,7 @@ flowchart LR
 
 ---
 
-## Education
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Education
 
 | Degree | Institution | University | Year |
 | :--- | :--- | :--- | :--- |
@@ -246,7 +300,7 @@ flowchart LR
 | Credential | Issuer | Date |
 | :--- | :--- | :-: |
 | Smart India Hackathon 2025, Evaluator | Govt. of India & AICTE | Dec 2025 |
-| Paranox 2.0 National Hackathon, 2nd Runner Up | TechXNinjas | Nov 2025 |
+| Paranox 2.0 National Hackathon, 2nd Runner Up (1,552 teams) | TechXNinjas | Nov 2025 |
 | Certificate of Competency: AI on Jetson Nano | NVIDIA | Nov 2025 |
 | Python Developer (~300 hours) | freeCodeCamp | Feb 2026 |
 | Python Essentials 1 | Cisco & OpenEDG | Jan 2026 |
@@ -254,7 +308,7 @@ flowchart LR
 
 ---
 
-## GitHub Analytics
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> GitHub Analytics
 
 <sub>Generated daily by [GitHub Actions](./.github/workflows/metrics.yml) into `./assets/metrics/`, so there are no live API calls to rate-limit.</sub>
 
@@ -289,16 +343,59 @@ flowchart LR
 
 ---
 
-## Contact
-
-Open to research collaboration, open-source engineering and technical discussion on AI/ML, edge systems and full-stack architecture.
-
-**Email:** [princelv84@gmail.com](mailto:princelv84@gmail.com) · **Portfolio:** [lovnishverma.in](https://www.lovnishverma.in)
-
-[LinkedIn](https://www.linkedin.com/in/lovnishverma) · [GitHub](https://github.com/lovnishverma) · [Hugging Face](https://huggingface.co/lovnishverma) · [Kaggle](https://www.kaggle.com/lovnishverma) · [LeetCode](https://leetcode.com/u/lovnishverma/) · [Stack Overflow](https://stackoverflow.com/users/29374730/lovnish-verma) · [X](https://x.com/lovnishofficial)
-
-[GitHub Sponsors](https://github.com/sponsors/lovnishverma) · [Buy Me a Coffee](https://buymeacoffee.com/lovnishverma)
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Let's Build Together
 
 <div align="center">
-<sub>System Engineer @ IIT Ropar · AI/ML &amp; Full-Stack Engineer · Ex-NIELIT Ropar · Ropar / Chandigarh, Punjab, India</sub>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&lines=Open+to+AI%2FML+Research+Collaborations;Full-Stack+%26+Edge+AI+System+Architecture;Explore+Projects+%26+Articles+at+lovnishverma.in;Let's+Build+Something+That+Matters" alt="Open to AI/ML Research Collaborations | Explore lovnishverma.in" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center">
+
+**🔗 Professional**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-lovnishverma.in-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=00D9FF)](https://www.lovnishverma.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/lovnishverma)
+[![ORCID](https://img.shields.io/badge/ORCID-0A0A0A?style=for-the-badge&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0009-3992-030X)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-0A0A0A?style=for-the-badge&logo=researchgate&logoColor=00CCBB)](https://www.researchgate.net/profile/Lovnish-Verma)
+
+</td>
+<td align="center">
+
+**💻 Development**
+
+[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lovnishverma)
+[![HuggingFace](https://img.shields.io/badge/Hugging%20Face-0A0A0A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/lovnishverma)
+[![Kaggle](https://img.shields.io/badge/Kaggle-0A0A0A?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/lovnishverma)
+[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-0A0A0A?style=for-the-badge&logo=stack-overflow&logoColor=FE7A16)](https://stackoverflow.com/users/29374730/lovnish-verma)
+
+</td>
+<td align="center">
+
+**📱 Content**
+
+[![YouTube](https://img.shields.io/badge/YouTube-0A0A0A?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://www.youtube.com/@lovnishverma)
+[![Medium](https://img.shields.io/badge/Medium-0A0A0A?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@lovnishverma)
+[![X/Twitter](https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/lovnishofficial)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+**📧 Email:** [princelv84@gmail.com](mailto:princelv84@gmail.com) &nbsp;|&nbsp; **🌐 Portfolio:** [lovnishverma.in](https://www.lovnishverma.in) &nbsp;|&nbsp; **📍** Ropar / Chandigarh, Punjab, India 🇮🇳
+
+<br/>
+
+[![Buy Me A Coffee](https://img.shields.io/badge/☕%20Buy%20Me%20A%20Coffee-0A0A0A?style=for-the-badge&logo=buy-me-a-coffee&logoColor=FFDD00)](https://buymeacoffee.com/lovnishverma)
+[![GitHub Sponsors](https://img.shields.io/badge/💖%20Sponsor-0A0A0A?style=for-the-badge&logo=github-sponsors&logoColor=EA4AAA)](https://github.com/sponsors/lovnishverma)
+
+<br/>
+
+<sub>System Engineer @ IIT Ropar · AI/ML &amp; Full-Stack Engineer · Ex-NIELIT Ropar · Portfolio: <a href="https://www.lovnishverma.in">lovnishverma.in</a></sub>
+
 </div>
