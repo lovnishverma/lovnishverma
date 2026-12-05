@@ -142,6 +142,13 @@ class LovnishVerma:
 
 - Four-way intersection controller using live vehicle-density estimation and YOLOv8 emergency-vehicle priority routing.
 
+### 📱 AMD GatePass — Multi-Tenant Enterprise Gate Pass System
+**Built for Client: [Rahul Dilip Pawar](https://play.google.com/store/apps/developer?id=Rahul+Dilip+Pawar)** · [Repo](https://github.com/lovnishverma/AMD-GatePass) · [Google Play](https://play.google.com/store/apps/details?id=com.amd.gatepass) · [Web App](https://amd-gatepass.web.app)  
+`Flutter` `Dart` `Riverpod` `Firebase` `Cloud Functions` `FCM`
+
+- Built and shipped a production **Android & Web** gate-pass platform for educational groups, hostels and trusts (`apply → multi-level approval → HMAC-SHA256 QR pass → atomic OUT/IN scan → overdue escalation`).
+- Implemented server-side multi-tenant isolation in Cloud Firestore, role-based dashboards, FCM push notifications and CSV/Excel/PDF audit exports.
+
 ---
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt=""> Projects by Category
@@ -182,10 +189,11 @@ class LovnishVerma:
 </details>
 
 <details>
-<summary><strong>Web, E-commerce & Automation</strong> (3)</summary>
+<summary><strong>Web, Mobile, E-commerce &amp; Automation</strong> (4)</summary>
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **AMD GatePass** | Multi-tenant Android & Web gate-pass app with HMAC QR & approval chains (Client: [Rahul Dilip Pawar](https://play.google.com/store/apps/developer?id=Rahul+Dilip+Pawar)) | `Flutter` `Dart` `Firebase` | [Repo](https://github.com/lovnishverma/AMD-GatePass) · [Play Store](https://play.google.com/store/apps/details?id=com.amd.gatepass) · [Web](https://amd-gatepass.web.app) |
 | **G.K. Almirah** | WooCommerce storefront with PDF invoices, SMTP and an AR room visualizer | `WooCommerce` `PHP 8.2` `WebRTC` | [Repo](https://github.com/lovnishverma/gkalmirah) · [Site](https://gkalmirah.com/) |
 | **FutureSkills PRIME Portal** | Nomination workflow with PDF/DOCX generation and bulk ZIP export | `Flask` `MongoDB` | [Repo](https://github.com/lovnishverma/futureskillsprime) · [App](https://futureskillsprime.onrender.com/) |
 | **JustBuying.in** | Custom-themed WooCommerce storefront | `WordPress` `MySQL` | [Repo](https://github.com/lovnishverma/justbuying) |
@@ -223,7 +231,7 @@ class LovnishVerma:
 
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="22" alt=""> Full-Stack & Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flask,django,fastapi,react,nextjs,nodejs,js,ts,php,mongodb,postgresql,mysql,redis,sqlite" alt="Full-Stack and Database Icons" />
+  <img src="https://skillicons.dev/icons?i=flask,django,fastapi,react,nextjs,nodejs,js,ts,php,flutter,dart,firebase,mongodb,postgresql,mysql,redis,sqlite" alt="Full-Stack, Mobile and Database Icons" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white&labelColor=0A0A0A" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Gradio-FF7C00?style=flat-square&logo=gradio&logoColor=white&labelColor=0A0A0A" alt="Gradio" />
   <img src="https://img.shields.io/badge/ChromaDB-1A1A1A?style=flat-square&logo=chromadb&logoColor=white&labelColor=0A0A0A" alt="ChromaDB" />
