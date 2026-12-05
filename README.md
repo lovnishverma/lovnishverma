@@ -453,6 +453,27 @@ class LovnishVerma:
 </tr>
 </table>
 
+<!-- Project Row 7 (E-Commerce & Automation Showcase) -->
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### 🛡️ [G.K. Almirah — Enterprise E-Commerce & Custom Automation Platform](https://github.com/lovnishverma/gkalmirah)
+**Production Storefront & Custom Business Workflows for G.K. Almirah Works** &nbsp;·&nbsp; [🌐 Live Website](https://gkalmirah.com/)
+
+`WordPress` `WooCommerce (HPOS)` `PHP 8.2+` `Vanilla JS / AJAX` `DOMPDF` `PHPMailer SSL SMTP` `WebRTC AR`
+
+- Engineered a custom WooCommerce storefront (`gkalmirah-theme` on Astra) featuring dual-image **"View Inside"** product cards, dynamic color swatches, live SKU/category AJAX search, and a `localStorage` wishlist with branded HTML email export.
+- Built an automated post-order **PDF Invoice & Email Delivery** workflow using DOMPDF (`GK/INV/XXXX` sequential numbering, custom `₹` currency/CSS hooks) attached automatically to order lifecycle emails and dispatched over authenticated SSL SMTP.
+- Implemented custom checkout validation (`_billing_whatsapp`, 10-digit mobile/WhatsApp, 6-digit Indian PIN), Kannauj destination-aware delivery labels, first-order coupon/session guards, automatic **guest-to-account order linking**, and a 4-stage **Track Order** portal.
+- Developed a **Live Spatial 1:1 Scale AR Room Visualizer** (WebRTC viewfinder, `6 ft` scale guide, `.glb`/`.usdz` 3D model support) alongside 7 Custom Post Type admin workflows (warranty card uploads, distributors, careers, leads, and store-manager tools).
+
+[![GK Almirah](https://lovnish-github-readme-stats.vercel.app/api/pin/?username=lovnishverma&repo=gkalmirah&theme=react&hide_border=true&bg_color=0A0A0A&title_color=00D9FF&text_color=C9D1D9&icon_color=FF6B35)](https://github.com/lovnishverma/gkalmirah)
+
+</td>
+</tr>
+</table>
+
 </div>
 
 ---
