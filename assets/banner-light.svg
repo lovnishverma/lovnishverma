@@ -1,26 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Lovnish Verma — System Engineer at IIT Ropar | AI/ML &amp; Full-Stack Engineer | Ex-NIELIT Ropar">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Lovnish Verma — System Engineer at IIT Ropar | AI/ML and Full-Stack Engineer | Ex-NIELIT Ropar">
   <defs>
-    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f6f8fa"/>
-      <stop offset="50%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#eef4fb"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef5fc"/>
     </linearGradient>
-    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="stroke-l" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0969da"/>
-      <stop offset="55%" stop-color="#0077b6"/>
+      <stop offset="50%" stop-color="#0077b6"/>
       <stop offset="100%" stop-color="#cf222e"/>
     </linearGradient>
-    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d0d7de" stroke-width="0.75"/>
+    <radialGradient id="glow-l1" cx="18%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-l2" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#cf222e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#cf222e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d0d7de" opacity="0.8"/>
     </pattern>
   </defs>
-  <rect width="1200" height="220" rx="14" fill="url(#bg-light)"/>
-  <rect width="1200" height="220" rx="14" fill="url(#grid-light)" opacity="0.55"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="13.5" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
-  <path d="M0,185 C260,150 420,210 700,180 C920,155 1060,195 1200,172 L1200,220 L0,220 Z" fill="#0969da" opacity="0.06"/>
-  <path d="M0,196 C300,170 540,214 840,188 C1010,173 1110,198 1200,188 L1200,220 L0,220 Z" fill="#0077b6" opacity="0.08"/>
-  <rect x="64" y="34" width="1072" height="2.5" rx="1.25" fill="url(#accent-light)" opacity="0.9"/>
-  <text x="600" y="106" text-anchor="middle" fill="#1f2328" font-size="52" font-weight="800" letter-spacing="0.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">Lovnish Verma</text>
-  <text x="600" y="146" text-anchor="middle" fill="#0969da" font-size="20" font-weight="600" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">System Engineer @ IIT Ropar  |  AI/ML &amp; Full-Stack Engineer  |  Ex-NIELIT Ropar</text>
-  <text x="600" y="178" text-anchor="middle" fill="#57606a" font-size="14.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">GenAI &amp; LLMs  ·  Computer Vision  ·  Edge AI / IoT  ·  e-Governance Systems  ·  Blockchain</text>
+
+  <rect width="1200" height="240" rx="16" fill="url(#bg-l)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#dots-l)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#glow-l1)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#glow-l2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="15.25" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <g stroke="#0969da" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+    <path d="M44,178 L98,136 L158,158 L206,104"/>
+    <path d="M98,136 L122,74 L196,62"/>
+    <path d="M1156,64 L1098,108 L1038,88 L990,144"/>
+    <path d="M1098,108 L1076,174 L1004,186"/>
+  </g>
+  <g fill="#0969da" opacity="0.45">
+    <circle cx="44" cy="178" r="3"/>
+    <circle cx="98" cy="136" r="3.5"/>
+    <circle cx="158" cy="158" r="2.5"/>
+    <circle cx="206" cy="104" r="3"/>
+    <circle cx="122" cy="74" r="2.5"/>
+    <circle cx="1156" cy="64" r="3"/>
+    <circle cx="1098" cy="108" r="3.5"/>
+    <circle cx="1038" cy="88" r="2.5"/>
+    <circle cx="990" cy="144" r="3"/>
+    <circle cx="1076" cy="174" r="2.5"/>
+  </g>
+
+  <rect x="380" y="28" width="440" height="2.5" rx="1.25" fill="url(#stroke-l)" opacity="0.9"/>
+
+  <rect x="448" y="46" width="304" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="468" cy="59" r="4" fill="#1a7f37"/>
+  <text x="608" y="63" text-anchor="middle" fill="#24292f" font-size="12" font-weight="600" letter-spacing="0.6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">SYSTEM ENGINEER @ IIT ROPAR</text>
+
+  <text x="600" y="124" text-anchor="middle" fill="#1f2328" font-size="54" font-weight="800" letter-spacing="0.4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">Lovnish Verma</text>
+
+  <text x="600" y="160" text-anchor="middle" fill="#0969da" font-size="19" font-weight="600" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">AI/ML &amp; Full-Stack Engineer  ·  Ex-NIELIT Ropar  ·  Research Author</text>
+
+  <text x="600" y="194" text-anchor="middle" fill="#57606a" font-size="14" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">GenAI &amp; LLMs  ·  Computer Vision  ·  Edge AI / IoT  ·  e-Governance Systems  ·  Blockchain</text>
 </svg>

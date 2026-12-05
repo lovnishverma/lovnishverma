@@ -410,24 +410,34 @@ def render_stats_svg(data: dict[str, Any], theme_name: str, updated: str) -> str
     langs = sorted(data["languages"].items(), key=lambda x: x[1]["size"], reverse=True)
     top_lang = langs[0][0] if langs else "Python"
 
+    icons = {
+        "star": "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z",
+        "repo": "M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z",
+        "fork": "M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z",
+        "people": "M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z",
+        "commit": "M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z",
+        "pr": "M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z",
+        "code": "m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z",
+    }
+
     rows = [
-        ("Total Stars Earned", fmt_num(data["stars"]), "★"),
-        ("Public Repositories", fmt_num(data["public_repos"]), "◈"),
-        ("Total Forks", fmt_num(data["forks"]), "⑂"),
-        ("Followers", fmt_num(data["followers"]), "◉"),
+        ("Total Stars Earned", fmt_num(data["stars"]), "star"),
+        ("Public Repositories", fmt_num(data["public_repos"]), "repo"),
+        ("Total Forks", fmt_num(data["forks"]), "fork"),
+        ("Followers", fmt_num(data["followers"]), "people"),
     ]
     if data["commits_year"] is not None:
-        rows.append(("Commits (Past 365d)", fmt_num(data["commits_year"]), "⚡"))
-        rows.append(("PRs & Issues (365d)", f"{data['prs_year'] or 0} / {data['issues_year'] or 0}", "⎇"))
+        rows.append(("Commits (Past 365d)", fmt_num(data["commits_year"]), "commit"))
+        rows.append(("PRs & Issues (365d)", f"{data['prs_year'] or 0} / {data['issues_year'] or 0}", "pr"))
     else:
-        rows.append(("Contributions (365d)", fmt_num(data["total_contributions_year"]), "⚡"))
-        rows.append(("Primary Language", top_lang, "◆"))
+        rows.append(("Contributions (365d)", fmt_num(data["total_contributions_year"]), "commit"))
+        rows.append(("Primary Language", top_lang, "code"))
 
     row_svg = []
-    for i, (label, val, icon) in enumerate(rows):
+    for i, (label, val, icon_key) in enumerate(rows):
         y = 66 + i * 22
         row_svg.append(
-            f'<text x="24" y="{y}" fill="{t["accent2"]}" font-size="13" font-family="\'Segoe UI\', Arial, sans-serif">{icon}</text>'
+            f'<g transform="translate(22, {y - 11}) scale(0.85)"><path fill="{t["accent2"]}" d="{icons[icon_key]}"/></g>'
             f'<text x="44" y="{y}" fill="{t["muted"]}" font-size="13" font-family="\'Segoe UI\', Arial, sans-serif">{html.escape(label)}</text>'
             f'<text x="434" y="{y}" text-anchor="end" fill="{t["text"]}" font-size="13" font-weight="700" font-family="\'SFMono-Regular\', Consolas, monospace">{html.escape(val)}</text>'
         )
