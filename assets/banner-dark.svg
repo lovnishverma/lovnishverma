@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Lovnish Verma — System Engineer at IIT Ropar | AI/ML &amp; Full-Stack Engineer | Ex-NIELIT Ropar">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#141b26"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="55%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262d" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" rx="14" fill="url(#bg-dark)"/>
+  <rect width="1200" height="220" rx="14" fill="url(#grid-dark)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="13.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M0,185 C260,150 420,210 700,180 C920,155 1060,195 1200,172 L1200,220 L0,220 Z" fill="#00d9ff" opacity="0.06"/>
+  <path d="M0,196 C300,170 540,214 840,188 C1010,173 1110,198 1200,188 L1200,220 L0,220 Z" fill="#58a6ff" opacity="0.08"/>
+  <rect x="64" y="34" width="1072" height="2.5" rx="1.25" fill="url(#accent-dark)" opacity="0.85"/>
+  <text x="600" y="106" text-anchor="middle" fill="#e6edf3" font-size="52" font-weight="800" letter-spacing="0.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">Lovnish Verma</text>
+  <text x="600" y="146" text-anchor="middle" fill="#00d9ff" font-size="20" font-weight="600" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">System Engineer @ IIT Ropar  |  AI/ML &amp; Full-Stack Engineer  |  Ex-NIELIT Ropar</text>
+  <text x="600" y="178" text-anchor="middle" fill="#8b949e" font-size="14.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">GenAI &amp; LLMs  ·  Computer Vision  ·  Edge AI / IoT  ·  e-Governance Systems  ·  Blockchain</text>
+</svg>

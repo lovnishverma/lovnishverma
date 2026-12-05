@@ -1,0 +1,51 @@
+name: Update GitHub Metrics SVGs
+
+on:
+  schedule:
+    # Run daily at 01:30 UTC (07:00 IST)
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/generate_metrics.py'
+      - '.github/workflows/metrics.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  generate-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate local metric SVGs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          # Optional PAT secret (classic PAT with read:user + repo, or fine-grained
+          # read-only metadata/user token) to include private contributions/repos.
+          # Falls back automatically to GITHUB_TOKEN when METRICS_TOKEN is unset.
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_OUT_DIR: assets/metrics
+        run: python scripts/generate_metrics.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/metrics/*.svg
+          if git diff --staged --quiet; then
+            echo "No metric SVG changes to commit."
+          else
+            git commit -m "chore(metrics): update daily GitHub metrics SVGs"
+            git push
+          fi
