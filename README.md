@@ -8,9 +8,7 @@
 
 # Lovnish Verma
 
-**System Engineer, IIT Ropar** · Applied AI/ML & Full-Stack Engineer · Former Project Engineer (AI/ML), NIELIT Ropar
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=950&height=48&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Engineer+%7C+Ex-NIELIT+Ropar;Mission+RAFTAAR%3A+425+Schools+%C2%B7+23+Districts;Certificate+Issuance%3A+Days+%E2%86%92+Minutes;4+Published+%C2%B7+1+Accepted+%C2%B7+1+Provisional" alt="System Engineer @ IIT Ropar · AI/ML & Full-Stack Engineer · Ex-NIELIT Ropar" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=950&height=48&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Engineer+%7C+Ex-NIELIT+Ropar;Mission+RAFTAAR%3A+425+Schools+%C2%B7+23+Districts;Certificate+Issuance%3A+Days+%E2%86%92+Minutes;4+Published+%C2%B7+1+Accepted+%C2%B7+1+Provisional" alt="System Engineer @ IIT Ropar · AI/ML & Full-Stack Engineer · Ex-NIELIT Ropar" />
 
 I ship production AI and software systems at government scale: a platform running in **425 schools across all 23 districts of Punjab**<br/>
 and a credentialing pipeline that cut certificate issuance **from days to minutes**.
@@ -18,19 +16,22 @@ and a credentialing pipeline that cut certificate issuance **from days to minute
 <sub><i>Engineering principle: if it isn't deployed, measured and maintained, it isn't done.</i></sub>
 
 <p>
-  <img src="https://img.shields.io/badge/Now-System%20Engineer%20%40%20IIT%20Ropar-00B4D8?style=flat-square&labelColor=0D1117" alt="Now: System Engineer at IIT Ropar" />
-  <img src="https://img.shields.io/badge/Mission%20RAFTAAR-425%20schools%20%C2%B7%2023%20districts-00B4D8?style=flat-square&labelColor=0D1117" alt="Mission RAFTAAR: 425 schools across 23 districts" />
-  <img src="https://img.shields.io/badge/Research-4%20published%20%C2%B7%201%20accepted%20%C2%B7%201%20provisional-00B4D8?style=flat-square&labelColor=0D1117" alt="Research: 4 published, 1 accepted, 1 provisionally accepted" />
-  <img src="https://img.shields.io/badge/Paranox%202.0-2nd%20runner--up%20of%201%2C552%20teams-00B4D8?style=flat-square&labelColor=0D1117" alt="Paranox 2.0 National Hackathon: 2nd runner-up of 1,552 teams" />
+  <img src="https://img.shields.io/badge/Now%20%C2%B7%20System%20Engineer%20%40%20IIT%20Ropar-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Now · System Engineer @ IIT Ropar" />
+  <img src="https://img.shields.io/badge/Mission%20RAFTAAR%20%C2%B7%20425%20Schools-3B82F6?style=for-the-badge&labelColor=0B1020" alt="Mission RAFTAAR · 425 Schools" />
+  <img src="https://img.shields.io/badge/Research%20%C2%B7%204%20Published%20%C2%B7%201%20Accepted%20%C2%B7%201%20Provisional-8B5CF6?style=for-the-badge&labelColor=0B1020" alt="Research · 4 Published · 1 Accepted · 1 Provisional" />
+  <img src="https://img.shields.io/badge/Ex--NIELIT%20Ropar%20%C2%B7%201%2C200%2B%20Trained-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Ex-NIELIT Ropar · 1,200+ Trained" />
 </p>
 
 <p>
-  <a href="https://www.lovnishverma.in"><img src="https://img.shields.io/badge/Portfolio-lovnishverma.in-0D1117?style=flat-square&logo=googlechrome&logoColor=00B4D8" alt="Portfolio: lovnishverma.in" /></a>
-  <a href="https://www.linkedin.com/in/lovnishverma"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-0D1117?style=flat-square&logo=googlescholar&logoColor=4285F4" alt="Google Scholar" /></a>
-  <a href="https://orcid.org/0009-0009-3992-030X"><img src="https://img.shields.io/badge/ORCID-0D1117?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
-  <a href="https://huggingface.co/lovnishverma"><img src="https://img.shields.io/badge/Hugging%20Face-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
-  <a href="mailto:princelv84@gmail.com"><img src="https://img.shields.io/badge/Email-princelv84%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email: princelv84@gmail.com" /></a>
+  <a href="https://www.lovnishverma.in"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=flat-square&labelColor=0B1020&logo=googlechrome&logoColor=22D3EE" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lovnishverma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&labelColor=0B1020&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0009-3992-030X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&labelColor=0B1020&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://huggingface.co/lovnishverma"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&labelColor=0B1020&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="https://www.kaggle.com/lovnishverma"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&labelColor=0B1020&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://www.youtube.com/@lovnishverma"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&labelColor=0B1020&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://medium.com/@lovnishverma"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&labelColor=0B1020&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:princelv84@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <sub>
@@ -47,102 +48,136 @@ and a credentialing pipeline that cut certificate issuance **from days to minute
 </div>
 
 ---
-
 <a id="engineering-impact"></a>
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> Engineering Impact
 
-| Metric | What it represents |
+<p align="center"><img src="./assets/impact-dashboard.svg" width="100%" alt="Engineering impact: 425 schools across 23 districts on Mission RAFTAAR; 81,800+ lines of code in 236+ files; certificate issuance cut from days to minutes; 800+ students and 400+ officials trained; research 4 published, 1 accepted, 1 provisionally accepted; 2nd runner-up of 1,552 teams at Paranox 2.0" /></p>
+
+<details>
+<summary>What these numbers represent</summary>
+<br/>
+
+| Metric | Context |
 | :-- | :-- |
 | **425 schools · 23 districts** | Government schools (356 PM SHRI + 69 GSSS) using Mission RAFTAAR, covering every district in Punjab |
-| **81,800+ LOC · 236+ files** | Size of the Mission RAFTAAR codebase I developed at NIELIT Ropar |
-| **Days → minutes** | Time to issue certificates and scorecards for a FutureSkills PRIME cohort, before and after my automation pipeline |
-| **800+ students · 400+ officials** | People I trained in AI/ML and Digital India programmes across 19+ government polytechnics (NIELIT Ropar) |
-| **4 published · 1 accepted · 1 provisional** | Peer-reviewed work in Springer LNNS, a Springer book and IJDT ([details](#research--publications)) |
-| **2nd runner-up of 1,552 teams** | *SmartLane AI* at the Paranox 2.0 National Hackathon; also an evaluator for Smart India Hackathon 2025 |
+| **81,800+ LOC** | Size of the Mission RAFTAAR codebase (236+ files), developed at NIELIT Ropar |
+| **Days → minutes** | Certificate and scorecard issuance per FutureSkills PRIME cohort, before vs. after automation |
+| **1,200+ trained** | 800+ students and 400+ government officials across 19+ government polytechnics (NIELIT Ropar) |
+| **4 · 1 · 1** | 4 published, 1 accepted, 1 provisionally accepted ([details](#research--publications)) |
+| **3rd of 1,552** | *SmartLane AI*, 2nd runner-up at the Paranox 2.0 National Hackathon; also an evaluator for Smart India Hackathon 2025 |
+
+</details>
 
 <sub>Personal repositories, publications and freelance work on this profile are independent or from prior roles. They are not owned or endorsed by IIT Ropar.</sub>
 
 ---
-
 <a id="featured-projects"></a>
 
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="34" alt=""> Featured Projects
 
-### Mission RAFTAAR — Statewide LMS & Digital Innovation Portal
+### 🚀 Mission RAFTAAR — Statewide LMS & Digital Innovation Portal
 <sub>Project authority: Department of School Education, Govt. of Punjab · Implementation partner: NIELIT Ropar · Developed during my NIELIT tenure</sub>
 
-- **Problem** — Punjab's government schools needed one platform for learning, assessment and the state student innovation fair, operating in every district.
-- **Solution** — Modular, zero-dependency PHP 8 + MySQL platform delivered as a PWA with 6-tier role-based access: LMS with `.zip` course backup/restore, proctored assessments, DISC profiling, and a live multi-judge rubric engine with a TV kiosk mode for fair judging.
-- **My contribution** — Platform architecture and development, plus security and performance hardening: prepared statements for every query, CSRF validation, and `O(1)` bulk hydration that removed `N+1` query patterns.
-- **Stack** — `PHP 8` `MySQL (PDO)` `Vanilla JS` `PWA`
-- **Impact** — In use across **425 schools in all 23 districts**; 81,800+ lines of code across 236+ files.
-- **Links** — [Code showcase](https://github.com/lovnishverma/mission-raftaar-portal-showcase) · [Live portal](https://missionraftaar.org/)
+<p align="center"><img src="./assets/mission-raftaar.svg" width="100%" alt="Mission RAFTAAR modules: LMS, proctored assessments, DISC profiling, tech fair judging, 6-tier RBAC; 425 schools, 23 districts, 81,800+ lines of code" /></p>
 
-### SightLine — Scene-Change Gating for Assistive Vision-Language Models
+<p>
+  <img src="https://img.shields.io/badge/PHP%208-777BB4?style=for-the-badge&labelColor=0B1020&logo=php&logoColor=white" alt="PHP 8" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&labelColor=0B1020&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&labelColor=0B1020&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&labelColor=0B1020&logo=pwa&logoColor=white" alt="PWA" />
+</p>
+
+- **Problem** — Punjab's government schools needed one platform for learning, assessment and the state student innovation fair, operating in every district.
+- **Solution** — Modular, zero-dependency PHP 8 + MySQL PWA with 6-tier role-based access: LMS with `.zip` course backup/restore, proctored assessments, DISC profiling, and a live multi-judge rubric engine with a TV kiosk mode.
+- **My contribution** — Platform architecture and development, plus hardening: prepared statements for every query, CSRF validation, and `O(1)` bulk hydration that removed `N+1` query patterns.
+- **Impact** — In use across **425 schools in all 23 districts**; 81,800+ lines of code across 236+ files.
+
+<p>
+  <a href="https://github.com/lovnishverma/mission-raftaar-portal-showcase"><img src="https://img.shields.io/badge/Code%20showcase-0B1020?style=for-the-badge&labelColor=0B1020&logo=github&logoColor=white" alt="Code showcase" /></a>
+  <a href="https://missionraftaar.org/"><img src="https://img.shields.io/badge/Live%20portal-22D3EE?style=for-the-badge&labelColor=0B1020&logo=googlechrome&logoColor=white" alt="Live portal" /></a>
+</p>
+
+### 👁️ SightLine — Scene-Change Gating for Assistive Vision-Language Models
 <sub>Research + implementation · Provisionally accepted at NICEDT-2027 (oral)</sub>
 
-- **Problem** — Assistive systems that narrate a live camera feed re-run the vision-language model on frames that haven't meaningfully changed, wasting compute and repeating audio to blind and low-vision users.
-- **Solution** — Reference-anchored gating: each frame is compared with the last *narrated* reference frame, and a priority-weighted decision determines whether the VLM (Florence-2, with PaddleOCR for text) runs again.
-- **My contribution** — Designed the gating algorithm, built the browser-deployed system and co-authored the paper.
-- **Stack** — `Python` `Florence-2` `PaddleOCR` `OpenCV`
-- **Status** — Provisionally accepted for oral presentation; evaluation results are reported in the paper.
-- **Links** — [Repository](https://github.com/lovnishverma/sightline)
+<p align="center"><img src="./assets/sightline.svg" width="100%" alt="SightLine pipeline: camera frame compared with last narrated frame, priority-weighted gate, Florence-2 VLM (PyTorch FP16), audio narration; unchanged scenes skip the VLM call" /></p>
 
-### NIELIT AI Assistant — Domain-Grounded Small Language Model
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=0B1020&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&labelColor=0B1020&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Florence--2-8B5CF6?style=for-the-badge&labelColor=0B1020" alt="Florence-2" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&labelColor=0B1020&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&labelColor=0B1020&logo=gradio&logoColor=white" alt="Gradio" />
+</p>
+
+- **Problem** — Assistive systems that narrate a live camera feed re-run the vision-language model on frames that haven't meaningfully changed, wasting compute and repeating audio to blind and low-vision users.
+- **Solution** — Reference-anchored gating: each frame is compared with the last *narrated* frame, and a priority-weighted decision determines whether the VLM runs again.
+- **My contribution** — Designed the gating algorithm, built the PyTorch / Florence-2 assistive pipeline with Gradio UI and queued TTS narration, and co-authored the paper.
+- **Status** — Provisionally accepted for oral presentation; evaluation results are reported in the paper and Zenodo record.
+
+<p>
+  <a href="https://github.com/lovnishverma/sightline"><img src="https://img.shields.io/badge/Repository-0B1020?style=for-the-badge&labelColor=0B1020&logo=github&logoColor=white" alt="Repository" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25022718"><img src="https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.25022718-3B82F6?style=for-the-badge&labelColor=0B1020" alt="Zenodo DOI" /></a>
+</p>
+
+### 🤖 NIELIT AI Assistant — Domain-Grounded Small Language Model
 <sub>Built at NIELIT Ropar</sub>
 
-- **Problem** — General-purpose chatbots hallucinate institution-specific details such as courses, procedures and contacts.
-- **Solution** — LoRA fine-tuning of Llama-3.2-1B on curated institutional knowledge, served through a streaming Gradio chat interface with **CPU-only** inference.
-- **My contribution** — Dataset curation, fine-tuning pipeline and deployment.
-- **Stack** — `Llama-3.2-1B` `LoRA` `Hugging Face` `Gradio`
-- **Impact** — Publicly accessible assistant that runs without a GPU.
-- **Links** — [Repository](https://github.com/lovnishverma/NIELIT-Assistant) · [Live demo](https://lovnishverma-nielit-assistant.hf.space)
+<p align="center"><img src="./assets/ai-assistant.svg" width="100%" alt="NIELIT AI Assistant pipeline: curated institutional data, LoRA fine-tuning of Llama-3.2-1B, Gradio streaming chat, CPU-only inference" /></p>
 
-### FutureSkills PRIME Certificate Automation
+- **Problem** — General-purpose chatbots hallucinate institution-specific details such as courses, procedures and contacts.
+- **Solution** — LoRA fine-tuning of Llama-3.2-1B on curated institutional knowledge, served through streaming Gradio chat with **CPU-only** inference.
+- **My contribution** — Dataset curation, fine-tuning pipeline and deployment.
+
+<p>
+  <a href="https://github.com/lovnishverma/NIELIT-Assistant"><img src="https://img.shields.io/badge/Repository-0B1020?style=for-the-badge&labelColor=0B1020&logo=github&logoColor=white" alt="Repository" /></a>
+  <a href="https://lovnishverma-nielit-assistant.hf.space"><img src="https://img.shields.io/badge/Live%20demo-FFD21E?style=for-the-badge&labelColor=0B1020&logo=huggingface&logoColor=white" alt="Live demo" /></a>
+</p>
+
+### 🎓 FutureSkills PRIME Certificate Automation
 <sub>MeitY & NASSCOM FutureSkills PRIME programmes · Built at NIELIT as lead developer</sub>
+
+<p align="center"><img src="./assets/certificate-automation.svg" width="100%" alt="Certificate automation pipeline: Excel roster, certificate render with QR, scorecard split, reconciliation by roll number, Mailjet bulk email; days to minutes" /></p>
 
 - **Problem** — Issuing credentials for each cohort took days of manual work: editing templates, generating QR codes, splitting a combined scorecard PDF, matching files by roll number and emailing hundreds of participants one by one.
 - **Solution** — Dual-track Django platform (Government Officer Training and Bootcamp) that runs the whole chain from an Excel roster to delivered email.
 - **My contribution** — Designed and built the platform end to end (~2,600 lines of Python across both tracks).
-- **Stack** — `Django` `OpenCV` `Pillow` `qrcode` `PyPDF2` `pandas` `Mailjet API v3.1`
 - **Impact** — End-to-end cohort issuance reduced **from days to minutes**.
-- **Links** — [Architecture showcase](https://github.com/lovnishverma/nielit-meity-certificate-automation) <sub>(documentation only; code, templates and participant data are confidential)</sub>
 
-<details>
-<summary>Pipeline architecture</summary>
-<br/>
+<p>
+  <a href="https://github.com/lovnishverma/nielit-meity-certificate-automation"><img src="https://img.shields.io/badge/Architecture%20showcase-0B1020?style=for-the-badge&labelColor=0B1020&logo=github&logoColor=white" alt="Architecture showcase" /></a>
+</p>
+<sub>Documentation only; code, templates and participant data are confidential.</sub>
 
-```mermaid
-flowchart LR
-    A["Excel roster<br/>12-column import"] --> B["Certificate render<br/>OpenCV + Pillow + QR"]
-    C["Combined scorecard PDF"] --> D["PyPDF2<br/>page-pair split"]
-    B --> E["Reconciliation by roll no.<br/>+ missing-file report"]
-    D --> E
-    E --> F["Mailjet bulk email<br/>certificate + scorecard"]
-```
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+#### 🚦 SmartLane AI
+<sub>Paranox 2.0 · 2nd runner-up of 1,552 teams</sub>
 
-### SmartLane AI — Adaptive Traffic & Emergency Routing
-<sub>Paranox 2.0 National Hackathon · 2nd runner-up of 1,552 teams</sub>
+YOLOv8 + OpenCV estimate vehicle density on all four approaches of an intersection and adjust signal timing, giving detected emergency vehicles priority. Hackathon team project.
 
-- **Problem** — Fixed-timer traffic signals ignore real traffic and hold up emergency vehicles.
-- **Solution** — YOLOv8 + OpenCV estimate vehicle density on all four approaches of an intersection and adjust signal timing, giving detected emergency vehicles priority.
-- **My contribution** — Hackathon team project.
-- **Stack** — `YOLOv8` `OpenCV` `Streamlit`
-- **Impact** — Placed 3rd overall (2nd runner-up) among 1,552 teams nationally.
-- **Links** — [Repository](https://github.com/lovnishverma/SMARTLANE-AI) · [Live demo](https://paranox-sourcecode.hf.space)
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&labelColor=0B1020" alt="YOLOv8" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&labelColor=0B1020&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=0B1020&logo=streamlit&logoColor=white" alt="Streamlit" />
 
-### AMD GatePass — Multi-Tenant Gate Pass Platform
+[Repository](https://github.com/lovnishverma/SMARTLANE-AI) · [Live demo](https://paranox-sourcecode.hf.space)
+
+</td>
+<td width="50%" valign="top">
+
+#### 📱 AMD GatePass
 <sub>Client project for <a href="https://play.google.com/store/apps/developer?id=Rahul+Dilip+Pawar">Rahul Dilip Pawar</a></sub>
 
-- **Problem** — Schools, hostels and trusts need a controlled, auditable way to approve and track exits and returns.
-- **Solution** — `apply → multi-level approval → HMAC-SHA256-signed QR pass → atomic OUT/IN scan → overdue escalation`, with role-based dashboards, push notifications and CSV/Excel/PDF audit exports.
-- **My contribution** — Designed and built the Android and web app, including server-side tenant isolation in Cloud Firestore.
-- **Stack** — `Flutter` `Dart` `Riverpod` `Firebase` `Cloud Functions` `FCM`
-- **Impact** — Shipped to production on Google Play and the web.
-- **Links** — [Repository](https://github.com/lovnishverma/AMD-GatePass) · [Google Play](https://play.google.com/store/apps/details?id=com.amd.gatepass) · [Web app](https://amd-gatepass.web.app)
+Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-signed QR passes, atomic OUT/IN scans, overdue escalation and audit exports. Designed and built end to end.
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&labelColor=0B1020&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&labelColor=0B1020&logo=firebase&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/Riverpod-0B1020?style=flat-square&labelColor=0B1020" alt="Riverpod" />
+
+[Repository](https://github.com/lovnishverma/AMD-GatePass) · [Showcase](https://github.com/lovnishverma/AMD-GatePass-Android) · [Google Play](https://play.google.com/store/apps/details?id=com.amd.gatepass) · [Web app](https://amd-gatepass.web.app)
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><strong>More projects</strong></summary>
@@ -167,117 +202,142 @@ flowchart LR
 </details>
 
 ---
-
 <a id="research--publications"></a>
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt=""> Research & Publications
 
-**4 published · 1 accepted · 1 provisionally accepted** — [Google Scholar](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-3992-030X) · [ResearchGate](https://www.researchgate.net/profile/Lovnish-Verma)
+<p align="center"><img src="./assets/research.svg" width="100%" alt="Research timeline: 2024 two published, 2025 two published, 2026 one accepted, 2027 one provisionally accepted" /></p>
+
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&labelColor=0B1020&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0009-3992-030X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&labelColor=0B1020&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://www.researchgate.net/profile/Lovnish-Verma"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&labelColor=0B1020&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+</p>
 
 **Research interests:** energy-aware assistive vision-language systems · small language models for CPU deployment · decentralized identity for constrained IoT devices.
 
 #### 2027
 > **SightLine: Reference-Anchored Scene-Change Gating for Energy-Aware Assistive Vision-Language Models**<br/>
 > NICEDT-2027, oral presentation · proceedings to be considered for Springer LNNS<br/>
-> `Provisionally accepted` · [Code](https://github.com/lovnishverma/sightline)
+> <img src="https://img.shields.io/badge/Provisionally%20accepted-D97706?style=flat-square&labelColor=0B1020" alt="Provisionally accepted" /> <a href="https://github.com/lovnishverma/sightline"><img src="https://img.shields.io/badge/Code-0B1020?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Code" /></a> <a href="https://doi.org/10.5281/zenodo.25022718"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25022718-3B82F6?style=flat-square&labelColor=0B1020" alt="DOI" /></a>
 
 #### 2026
 > **Design and Evaluation of a DID-Based Accountability Framework for Resource-Constrained IoT Devices**<br/>
 > Springer LNNS<br/>
-> `Accepted`
+> <img src="https://img.shields.io/badge/Accepted-3B82F6?style=flat-square&labelColor=0B1020" alt="Accepted" /> <img src="https://img.shields.io/badge/Springer-0B1020?style=flat-square&labelColor=0B1020&logo=springer&logoColor=white" alt="Springer" />
 
 #### 2025
 > **[Explainable AI for Web and Text Mining](https://journal.nielit.edu.in/index.php/01/article/view/135)**<br/>
 > IJDT (NIELIT journal)<br/>
-> `Published`
+> <img src="https://img.shields.io/badge/Published-16A34A?style=flat-square&labelColor=0B1020" alt="Published" />
 
 > **[Pioneering Advances in AI, Machine Learning, and Big Data Analytics](https://link.springer.com/chapter/10.1007/978-981-96-9935-3_32)**<br/>
-> Springer, book chapter · DOI [10.1007/978-981-96-9935-3_32](https://doi.org/10.1007/978-981-96-9935-3_32)<br/>
-> `Published`
+> Springer, book chapter<br/>
+> <img src="https://img.shields.io/badge/Published-16A34A?style=flat-square&labelColor=0B1020" alt="Published" /> <img src="https://img.shields.io/badge/Springer-0B1020?style=flat-square&labelColor=0B1020&logo=springer&logoColor=white" alt="Springer" /> <a href="https://doi.org/10.1007/978-981-96-9935-3_32"><img src="https://img.shields.io/badge/DOI%2010.1007%2F978--981--96--9935--3__32-0B1020?style=flat-square&labelColor=0B1020&logo=doi&logoColor=FAB70C" alt="DOI 10.1007/978-981-96-9935-3_32" /></a>
 
 #### 2024
 > **[Blockchain-Based Certificate Verification System: A Decentralized Approach](https://link.springer.com/chapter/10.1007/978-981-97-3601-0_36)**<br/>
-> Springer LNNS · DOI [10.1007/978-981-97-3601-0_36](https://doi.org/10.1007/978-981-97-3601-0_36)<br/>
-> `Published` · [Code](https://github.com/lovnishverma/CertiChain)
+> Springer LNNS<br/>
+> <img src="https://img.shields.io/badge/Published-16A34A?style=flat-square&labelColor=0B1020" alt="Published" /> <img src="https://img.shields.io/badge/Springer-0B1020?style=flat-square&labelColor=0B1020&logo=springer&logoColor=white" alt="Springer" /> <a href="https://doi.org/10.1007/978-981-97-3601-0_36"><img src="https://img.shields.io/badge/DOI%2010.1007%2F978--981--97--3601--0__36-0B1020?style=flat-square&labelColor=0B1020&logo=doi&logoColor=FAB70C" alt="DOI 10.1007/978-981-97-3601-0_36" /></a> <a href="https://github.com/lovnishverma/CertiChain"><img src="https://img.shields.io/badge/Code-0B1020?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Code" /></a>
 
 > **[IoT-Based Remote Control and Monitoring of Electrical Appliances](https://journal.nielit.edu.in/index.php/01/article/view/107)**<br/>
 > IJDT (NIELIT journal)<br/>
-> `Published` · [Code](https://github.com/lovnishverma/nielit-smartlab)
+> <img src="https://img.shields.io/badge/Published-16A34A?style=flat-square&labelColor=0B1020" alt="Published" /> <a href="https://github.com/lovnishverma/nielit-smartlab"><img src="https://img.shields.io/badge/Code-0B1020?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Code" /></a>
 
 ---
-
 <a id="experience"></a>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Experience
 
-**System Engineer** — Indian Institute of Technology Ropar · *Dec 2026 – present*
+**🏛️ System Engineer** — IIT Ropar · *Dec 2026 – present*
 - Software development, systems engineering and testing for institute platforms and workflows.
 - Technical documentation and cross-team engineering support.
 
-**Project Engineer (AI/ML)** — NIELIT Ropar · *Dec 2024 – Nov 2026*
+**🧠 Project Engineer (AI/ML)** — NIELIT Ropar · *Dec 2024 – Nov 2026*
 - Developed Mission RAFTAAR, the statewide learning and innovation platform for 425 government schools, as NIELIT's implementation of a Dept. of School Education, Punjab project.
 - Built the FutureSkills PRIME certificate automation pipeline and the NIELIT AI Assistant.
 - Designed ML pipelines from data ingestion to REST-served models.
 - Trained 800+ students and 400+ government officials across 19+ polytechnics; co-authored applied AI research.
 
-**Software Developer** — Smiling Walls, Chandigarh · *Nov 2023 – Aug 2024*
+**💻 Software Developer** — Smiling Walls, Chandigarh · *Nov 2023 – Aug 2024*
 - Automated Python data pipelines, improving efficiency by 40%.
 - Tested edge AI workloads on NVIDIA Jetson Nano and Orin; built real-time analytics dashboards.
 
-**AI/ML Engineer Intern** — NIELIT Ropar · *Apr 2023 – Oct 2023*
+**🔬 AI/ML Engineer Intern** — NIELIT Ropar · *Apr 2023 – Oct 2023*
 - Built NLP, computer vision and predictive models and integrated them into Flask, Django, Streamlit and Gradio apps.
 
 ---
-
 <a id="technical-capabilities"></a>
 
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="32" alt=""> Technical Capabilities
+<sub>Limited to tools used in shipped or published work.</sub>
 
-<sub>Limited to tools I have used in shipped or published work. The right-hand column shows where.</sub>
+**🧠 AI / Machine Learning**<br/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" alt="Python, TensorFlow, PyTorch, scikit-learn" />
+<img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&labelColor=0B1020" alt="XGBoost" /> <img src="https://img.shields.io/badge/SHAP-0B1020?style=flat-square&labelColor=0B1020" alt="SHAP" /> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&labelColor=0B1020&logo=keras&logoColor=white" alt="Keras" /><br/>
+<sub>Used in: Brain Tumor Detection, Diabetes Risk Predictor, emotion CNN</sub>
 
-| Area | Tools | Used in |
-| :-- | :-- | :-- |
-| **Languages** | Python, PHP, JavaScript, Dart, SQL, C++ (Arduino), Solidity | Across all projects |
-| **Machine & deep learning** | TensorFlow/Keras, PyTorch, scikit-learn, XGBoost, SHAP | Brain Tumor Detection, Diabetes Risk Predictor, emotion CNN |
-| **GenAI, LLMs & RAG** | Hugging Face Transformers, LoRA fine-tuning, Llama-3.2, Gemini API, Sentence-Transformers, RAG | NIELIT AI Assistant, TalentIQ, Book Recommender |
-| **Computer vision & edge AI** | OpenCV, YOLOv8, Dlib (CUDA), Florence-2, PaddleOCR, NVIDIA Jetson | SightLine, SmartLane AI, Jetson Face Attendance |
-| **Backend & APIs** | Django, Flask, PHP 8, REST, Firebase Cloud Functions | Certificate automation, Mission RAFTAAR, AMD GatePass |
-| **Frontend & mobile** | Flutter (Riverpod), vanilla JS / PWA, Streamlit, Gradio, WordPress/WooCommerce | AMD GatePass, Mission RAFTAAR, demos, G.K. Almirah |
-| **Databases & data** | MySQL, MongoDB, SQLite, Cloud Firestore, pandas | Mission RAFTAAR, FutureSkills PRIME Portal, AMD GatePass |
-| **Cloud & DevOps** | Hugging Face Spaces, Firebase Hosting, Render, GitHub Actions, Linux, Git | Live demos, this profile's metrics workflow |
-| **IoT & embedded** | ESP8266, DHT11 sensors, OTA updates | NIELIT Smart Lab |
-| **Blockchain & Web3** | Solidity, Ethereum, Web3.js, decentralized identifiers (DIDs) | CertiChain, DID accountability paper |
+**✨ Generative AI & LLMs**<br/>
+
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&labelColor=0B1020&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Llama%203.2-0467DF?style=flat-square&labelColor=0B1020&logo=meta&logoColor=white" alt="Llama 3.2" /> <img src="https://img.shields.io/badge/LoRA%20fine--tuning-8B5CF6?style=flat-square&labelColor=0B1020" alt="LoRA fine-tuning" /> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&labelColor=0B1020&logo=googlegemini&logoColor=white" alt="Gemini API" /> <img src="https://img.shields.io/badge/Sentence--Transformers-0B1020?style=flat-square&labelColor=0B1020" alt="Sentence-Transformers" /> <img src="https://img.shields.io/badge/RAG-3B82F6?style=flat-square&labelColor=0B1020" alt="RAG" /><br/>
+<sub>Used in: NIELIT AI Assistant, TalentIQ, Book Recommender</sub>
+
+**👁️ Computer Vision & Edge AI**<br/>
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&labelColor=0B1020" alt="YOLOv8" /> <img src="https://img.shields.io/badge/Florence--2-8B5CF6?style=flat-square&labelColor=0B1020" alt="Florence-2" /> <img src="https://img.shields.io/badge/Dlib%20%28CUDA%29-0B1020?style=flat-square&labelColor=0B1020" alt="Dlib (CUDA)" /> <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&labelColor=0B1020&logo=nvidia&logoColor=white" alt="NVIDIA Jetson" /><br/>
+<sub>Used in: SightLine, SmartLane AI, Jetson Face Attendance</sub>
+
+**🧩 Backend & Full-Stack**<br/>
+<img src="https://skillicons.dev/icons?i=django,flask,php,js,html,css,flutter,dart,wordpress&theme=dark" alt="Django, Flask, PHP, JavaScript, HTML, CSS, Flutter, Dart, WordPress" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=0B1020&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&labelColor=0B1020" alt="Gradio" /><br/>
+<sub>Used in: Mission RAFTAAR, certificate automation, AMD GatePass, G.K. Almirah</sub>
+
+**🗄️ Data**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=dark" alt="MySQL, MongoDB, SQLite, Firebase" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&labelColor=0B1020&logo=pandas&logoColor=white" alt="pandas" /><br/>
+<sub>Used in: Mission RAFTAAR, FutureSkills PRIME Portal, AMD GatePass</sub>
+
+**☁️ Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=githubactions,git,linux&theme=dark" alt="GitHub Actions, Git, Linux" />
+<img src="https://img.shields.io/badge/Hugging%20Face%20Spaces-FFD21E?style=flat-square&labelColor=0B1020&logo=huggingface&logoColor=black" alt="Hugging Face Spaces" /> <img src="https://img.shields.io/badge/Firebase%20Hosting-DD2C00?style=flat-square&labelColor=0B1020&logo=firebase&logoColor=white" alt="Firebase Hosting" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&labelColor=0B1020&logo=render&logoColor=black" alt="Render" /><br/>
+<sub>Used in: Live demos, this profile's metric workflows</sub>
+
+**📡 IoT & Embedded**<br/>
+<img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" alt="Arduino, C++" />
+<img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&labelColor=0B1020&logo=espressif&logoColor=white" alt="ESP8266" /> <img src="https://img.shields.io/badge/OTA%20updates-0B1020?style=flat-square&labelColor=0B1020" alt="OTA updates" /><br/>
+<sub>Used in: NIELIT Smart Lab</sub>
+
+**⛓️ Blockchain**<br/>
+<img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Solidity" />
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&labelColor=0B1020&logo=ethereum&logoColor=white" alt="Ethereum" /> <img src="https://img.shields.io/badge/Web3.js-F16822?style=flat-square&labelColor=0B1020&logo=web3dotjs&logoColor=white" alt="Web3.js" /> <img src="https://img.shields.io/badge/DIDs-0B1020?style=flat-square&labelColor=0B1020" alt="DIDs" /><br/>
+<sub>Used in: CertiChain, DID accountability paper</sub>
 
 ---
-
 <a id="education--recognition"></a>
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt=""> Education & Recognition
 
-**Academic qualifications**
-
-| Qualification | Institution | Years |
+| 🎓 Qualification | Institution | Years |
 | :-- | :-- | :-: |
 | B.Tech, Computer Science & Engineering | Green Hills Engineering College (HPTU) | 2020 – 2023 |
 | Diploma, Computer Engineering | Govt. Polytechnic Sundernagar (HPTECH) | 2017 – 2020 |
 
-**Competitions & professional recognition**
+**🏆 Competitions & professional recognition**
 - 2nd runner-up of 1,552 teams, Paranox 2.0 National Hackathon (TechXNinjas) · Nov 2025
 - Evaluator, Smart India Hackathon 2025 (Govt. of India & AICTE) · Dec 2025
 
-**Technical certifications**
+**📜 Technical certifications**
 - Python Developer (~300 hours) — freeCodeCamp · Feb 2026
 - Python Essentials 1 — Cisco & OpenEDG · Jan 2026
 - Certificate of Competency: AI on Jetson Nano — NVIDIA · Nov 2025
 - CyberShikshaa Fundamentals — Microsoft & DSCI · 2025
 
 ---
-
 <a id="github-activity"></a>
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> GitHub Activity
 
-<sub>Rendered daily by a <a href="./.github/workflows/metrics.yml">GitHub Actions workflow</a> into <code>./assets/metrics/</code>, so the cards load from this repository rather than a rate-limited live API.</sub>
+<sub>Stats cards are rendered daily by a <a href="./.github/workflows/metrics.yml">GitHub Actions workflow</a> into <code>./assets/metrics/</code>; the snake is generated by <a href="./.github/workflows/snake.yml">snake.yml</a>. Nothing depends on a rate-limited live stats API.</sub>
 
 <div align="center">
 <table>
@@ -305,29 +365,41 @@ flowchart LR
   <img alt="Contribution streak and weekly activity for lovnishverma" src="./assets/metrics/contribution-streak-dark.svg" width="932" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lovnishverma/lovnishverma/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lovnishverma/lovnishverma/output/github-snake.svg" />
+  <img alt="Animated snake eating the lovnishverma contribution graph" src="https://raw.githubusercontent.com/lovnishverma/lovnishverma/output/github-snake-dark.svg" width="100%" />
+</picture>
+
 <p>
-  <a href="https://github.com/lovnishverma?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-200%2B-0D1117?style=flat-square&logo=github&logoColor=white" alt="200+ public repositories" /></a>
-  <img src="https://img.shields.io/github/followers/lovnishverma?label=Followers&style=flat-square&color=00B4D8&labelColor=0D1117" alt="GitHub followers" />
-  <img src="https://komarev.com/ghpvc/?username=lovnishverma&label=Profile%20views&color=00B4D8&style=flat-square&labelColor=0D1117" alt="Profile views" />
+  <a href="https://github.com/lovnishverma?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories%20%C2%B7%20200%2B-0B1020?style=for-the-badge&labelColor=0B1020&logo=github&logoColor=white" alt="Public repositories · 200+" /></a>
+  <img src="https://img.shields.io/github/followers/lovnishverma?label=Followers&style=for-the-badge&color=22D3EE&labelColor=0B1020&logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/lovnishverma?label=Stars&style=for-the-badge&color=8B5CF6&labelColor=0B1020&logo=github" alt="GitHub stars" />
+  <img src="https://komarev.com/ghpvc/?username=lovnishverma&label=Profile%20views&color=3B82F6&style=for-the-badge" alt="Profile views" />
 </p>
 </div>
 
 ---
-
 <a id="contact"></a>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Contact
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&lines=Open+to+AI%2FML+Research+Collaborations;Production+GenAI+%26+Edge+AI+Systems;Explore+Projects+%26+Articles+at+lovnishverma.in;Let's+Build+Something+That+Matters" alt="Open to AI/ML research collaborations · Production GenAI & Edge AI systems" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=720&lines=Open+to+AI%2FML+Research+Collaborations;Production+GenAI+%26+Edge+AI+Systems;Explore+Projects+%26+Articles+at+lovnishverma.in;Let's+Build+Something+That+Matters" alt="Open to AI/ML research collaborations · Production GenAI & Edge AI systems" />
 
 **Open to applied AI/ML research collaborations, production GenAI and edge AI systems, and engineering roles.**
 
-[princelv84@gmail.com](mailto:princelv84@gmail.com) · [lovnishverma.in](https://www.lovnishverma.in) · [LinkedIn](https://www.linkedin.com/in/lovnishverma) · [Kaggle](https://www.kaggle.com/lovnishverma) · [Stack Overflow](https://stackoverflow.com/users/29374730/lovnish-verma)<br/>
-Writing & talks: [Medium](https://medium.com/@lovnishverma) · [YouTube](https://www.youtube.com/@lovnishverma) · [X](https://x.com/lovnishofficial)
-
-<br/>
+<p>
+  <a href="mailto:princelv84@gmail.com"><img src="https://img.shields.io/badge/princelv84%40gmail.com-EA4335?style=for-the-badge&labelColor=0B1020&logo=gmail&logoColor=white" alt="princelv84@gmail.com" /></a>
+  <a href="https://www.lovnishverma.in"><img src="https://img.shields.io/badge/lovnishverma.in-0B1020?style=for-the-badge&labelColor=0B1020&logo=googlechrome&logoColor=22D3EE" alt="lovnishverma.in" /></a>
+  <a href="https://www.linkedin.com/in/lovnishverma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=0B1020&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+<p>
+  <a href="https://stackoverflow.com/users/29374730/lovnish-verma"><img src="https://img.shields.io/badge/Stack%20Overflow-0B1020?style=flat-square&labelColor=0B1020&logo=stackoverflow&logoColor=FE7A16" alt="Stack Overflow" /></a>
+  <a href="https://x.com/lovnishofficial"><img src="https://img.shields.io/badge/X-0B1020?style=flat-square&labelColor=0B1020&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.researchgate.net/profile/Lovnish-Verma"><img src="https://img.shields.io/badge/ResearchGate-0B1020?style=flat-square&labelColor=0B1020&logo=researchgate&logoColor=00CCBB" alt="ResearchGate" /></a>
+</p>
 
 [![Buy Me A Coffee](https://img.shields.io/badge/☕%20Buy%20Me%20A%20Coffee-0A0A0A?style=for-the-badge&logo=buy-me-a-coffee&logoColor=FFDD00)](https://buymeacoffee.com/lovnishverma)
 [![GitHub Sponsors](https://img.shields.io/badge/💖%20Sponsor-0A0A0A?style=for-the-badge&logo=github-sponsors&logoColor=EA4AAA)](https://github.com/sponsors/lovnishverma)
