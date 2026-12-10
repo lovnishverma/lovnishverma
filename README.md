@@ -10,6 +10,8 @@
 
 **System Engineer, IIT Ropar** · Applied AI/ML & Full-Stack Engineer · Former Project Engineer (AI/ML), NIELIT Ropar
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=950&height=48&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Engineer+%7C+Ex-NIELIT+Ropar;Mission+RAFTAAR%3A+425+Schools+%C2%B7+23+Districts;Certificate+Issuance%3A+Days+%E2%86%92+Minutes;4+Published+%C2%B7+1+Accepted+%C2%B7+1+Provisional" alt="System Engineer @ IIT Ropar · AI/ML & Full-Stack Engineer · Ex-NIELIT Ropar" />
+
 I ship production AI and software systems at government scale: a platform running in **425 schools across all 23 districts of Punjab**<br/>
 and a credentialing pipeline that cut certificate issuance **from days to minutes**.
 
@@ -46,7 +48,9 @@ and a credentialing pipeline that cut certificate issuance **from days to minute
 
 ---
 
-## Engineering Impact
+<a id="engineering-impact"></a>
+
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> Engineering Impact
 
 | Metric | What it represents |
 | :-- | :-- |
@@ -61,7 +65,9 @@ and a credentialing pipeline that cut certificate issuance **from days to minute
 
 ---
 
-## Featured Projects
+<a id="featured-projects"></a>
+
+## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="34" alt=""> Featured Projects
 
 ### Mission RAFTAAR — Statewide LMS & Digital Innovation Portal
 <sub>Project authority: Department of School Education, Govt. of Punjab · Implementation partner: NIELIT Ropar · Developed during my NIELIT tenure</sub>
@@ -162,7 +168,9 @@ flowchart LR
 
 ---
 
-## Research & Publications
+<a id="research--publications"></a>
+
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt=""> Research & Publications
 
 **4 published · 1 accepted · 1 provisionally accepted** — [Google Scholar](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-3992-030X) · [ResearchGate](https://www.researchgate.net/profile/Lovnish-Verma)
 
@@ -198,7 +206,9 @@ flowchart LR
 
 ---
 
-## Experience
+<a id="experience"></a>
+
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Experience
 
 **System Engineer** — Indian Institute of Technology Ropar · *Dec 2026 – present*
 - Software development, systems engineering and testing for institute platforms and workflows.
@@ -219,7 +229,9 @@ flowchart LR
 
 ---
 
-## Technical Capabilities
+<a id="technical-capabilities"></a>
+
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="32" alt=""> Technical Capabilities
 
 <sub>Limited to tools I have used in shipped or published work. The right-hand column shows where.</sub>
 
@@ -238,7 +250,9 @@ flowchart LR
 
 ---
 
-## Education & Recognition
+<a id="education--recognition"></a>
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt=""> Education & Recognition
 
 **Academic qualifications**
 
@@ -259,7 +273,9 @@ flowchart LR
 
 ---
 
-## GitHub Activity
+<a id="github-activity"></a>
+
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> GitHub Activity
 
 <sub>Rendered daily by a <a href="./.github/workflows/metrics.yml">GitHub Actions workflow</a> into <code>./assets/metrics/</code>, so the cards load from this repository rather than a rate-limited live API.</sub>
 
@@ -298,15 +314,24 @@ flowchart LR
 
 ---
 
-## Contact
+<a id="contact"></a>
+
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Contact
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&lines=Open+to+AI%2FML+Research+Collaborations;Production+GenAI+%26+Edge+AI+Systems;Explore+Projects+%26+Articles+at+lovnishverma.in;Let's+Build+Something+That+Matters" alt="Open to AI/ML research collaborations · Production GenAI & Edge AI systems" />
 
 **Open to applied AI/ML research collaborations, production GenAI and edge AI systems, and engineering roles.**
 
 [princelv84@gmail.com](mailto:princelv84@gmail.com) · [lovnishverma.in](https://www.lovnishverma.in) · [LinkedIn](https://www.linkedin.com/in/lovnishverma) · [Kaggle](https://www.kaggle.com/lovnishverma) · [Stack Overflow](https://stackoverflow.com/users/29374730/lovnish-verma)<br/>
 Writing & talks: [Medium](https://medium.com/@lovnishverma) · [YouTube](https://www.youtube.com/@lovnishverma) · [X](https://x.com/lovnishofficial)
 
-<sub>Ropar / Chandigarh, Punjab, India · <a href="https://buymeacoffee.com/lovnishverma">Buy me a coffee</a> · <a href="https://github.com/sponsors/lovnishverma">GitHub Sponsors</a></sub>
+<br/>
+
+[![Buy Me A Coffee](https://img.shields.io/badge/☕%20Buy%20Me%20A%20Coffee-0A0A0A?style=for-the-badge&logo=buy-me-a-coffee&logoColor=FFDD00)](https://buymeacoffee.com/lovnishverma)
+[![GitHub Sponsors](https://img.shields.io/badge/💖%20Sponsor-0A0A0A?style=for-the-badge&logo=github-sponsors&logoColor=EA4AAA)](https://github.com/sponsors/lovnishverma)
+
+<sub>Ropar / Chandigarh, Punjab, India 🇮🇳</sub>
 
 </div>
