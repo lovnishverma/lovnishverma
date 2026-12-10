@@ -1,3 +1,4 @@
+<a id="top"></a>
 <div align="center">
 
 <picture>
@@ -34,16 +35,22 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
   <a href="mailto:princelv84@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<sub>
-  <a href="#engineering-impact">Impact</a> ·
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#research--publications">Research</a> ·
-  <a href="#experience">Experience</a> ·
-  <a href="#technical-capabilities">Capabilities</a> ·
-  <a href="#education--recognition">Education</a> ·
-  <a href="#github-activity">Activity</a> ·
-  <a href="#contact">Contact</a>
-</sub>
+<p>
+  <a href="#engineering-impact"><kbd>⚡ Impact</kbd></a>&nbsp;
+  <a href="#featured-projects"><kbd>🚀 Projects</kbd></a>&nbsp;
+  <a href="#research--publications"><kbd>📚 Research</kbd></a>&nbsp;
+  <a href="#experience"><kbd>💼 Experience</kbd></a>&nbsp;
+  <a href="#technical-capabilities"><kbd>🛠️ Capabilities</kbd></a>&nbsp;
+  <a href="#education--recognition"><kbd>🎓 Recognition</kbd></a>&nbsp;
+  <a href="#github-activity"><kbd>📊 Activity</kbd></a>&nbsp;
+  <a href="#contact"><kbd>✉️ Contact</kbd></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
+  <img alt="Live engineering telemetry: System Engineer at IIT Ropar, SightLine and DID IoT research, Applied GenAI, CV, Edge AI/IoT and Web" src="./assets/now-dark.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -57,7 +64,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> Engineering Impact
 
-<p align="center"><img src="./assets/impact-dashboard.svg" width="100%" alt="Engineering impact: 425 schools across 23 districts on Mission RAFTAAR; 81,800+ lines of code in 236+ files; certificate issuance cut from days to minutes; 800+ students and 400+ officials trained; research 4 published, 1 accepted, 1 provisionally accepted; 2nd runner-up of 1,552 teams at Paranox 2.0" /></p>
+<p align="center"><a href="https://www.lovnishverma.in"><img src="./assets/impact-dashboard.svg" width="100%" alt="Engineering impact: 425 schools across 23 districts on Mission RAFTAAR; 81,800+ lines of code in 236+ files; certificate issuance cut from days to minutes; 800+ students and 400+ officials trained; research 4 published, 1 accepted, 1 provisionally accepted; 2nd runner-up of 1,552 teams at Paranox 2.0" /></a></p>
 
 <details>
 <summary>What these numbers represent</summary>
@@ -89,7 +96,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 🚀 Mission RAFTAAR — Statewide LMS & Digital Innovation Portal
 <sub>Project authority: Department of School Education, Govt. of Punjab · Implementation partner: NIELIT Ropar · Developed during my NIELIT tenure</sub>
 
-<p align="center"><img src="./assets/mission-raftaar.svg" width="100%" alt="Mission RAFTAAR modules: LMS, proctored assessments, DISC profiling, tech fair judging, 6-tier RBAC; 425 schools, 23 districts, 81,800+ lines of code" /></p>
+<p align="center"><a href="https://missionraftaar.org/"><img src="./assets/mission-raftaar.svg" width="100%" alt="Mission RAFTAAR modules: LMS, proctored assessments, DISC profiling, tech fair judging, 6-tier RBAC; 425 schools, 23 districts, 81,800+ lines of code" /></a></p>
 
 <p>
   <img src="https://img.shields.io/badge/PHP%208-777BB4?style=for-the-badge&labelColor=0B1020&logo=php&logoColor=white" alt="PHP 8" />
@@ -111,7 +118,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 👁️ SightLine — Scene-Change Gating for Assistive Vision-Language Models
 <sub>Research + implementation · Provisionally accepted at NICEDT-2027 (oral)</sub>
 
-<p align="center"><img src="./assets/sightline.svg" width="100%" alt="SightLine pipeline: camera frame compared with last narrated frame, priority-weighted gate, Florence-2 VLM (PyTorch FP16), audio narration; unchanged scenes skip the VLM call" /></p>
+<p align="center"><a href="https://github.com/lovnishverma/sightline"><img src="./assets/sightline.svg" width="100%" alt="SightLine pipeline: camera frame compared with last narrated frame, priority-weighted gate, Florence-2 VLM (PyTorch FP16), audio narration; unchanged scenes skip the VLM call" /></a></p>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=0B1020&logo=python&logoColor=white" alt="Python" />
@@ -134,7 +141,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 🤖 NIELIT AI Assistant — Domain-Grounded Small Language Model
 <sub>Built at NIELIT Ropar</sub>
 
-<p align="center"><img src="./assets/ai-assistant.svg" width="100%" alt="NIELIT AI Assistant pipeline: curated institutional data, LoRA fine-tuning of Llama-3.2-1B, Gradio streaming chat, CPU-only inference" /></p>
+<p align="center"><a href="https://lovnishverma-nielit-assistant.hf.space"><img src="./assets/ai-assistant.svg" width="100%" alt="NIELIT AI Assistant pipeline: curated institutional data, LoRA fine-tuning of Llama-3.2-1B, Gradio streaming chat, CPU-only inference" /></a></p>
 
 - **Problem** — General-purpose chatbots hallucinate institution-specific details such as courses, procedures and contacts.
 - **Solution** — LoRA fine-tuning of Llama-3.2-1B on curated institutional knowledge, served through streaming Gradio chat with **CPU-only** inference.
@@ -148,7 +155,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 🎓 FutureSkills PRIME Certificate Automation
 <sub>MeitY & NASSCOM FutureSkills PRIME programmes · Built at NIELIT as lead developer</sub>
 
-<p align="center"><img src="./assets/certificate-automation.svg" width="100%" alt="Certificate automation pipeline: Excel roster, certificate render with QR, scorecard split, reconciliation by roll number, Mailjet bulk email; days to minutes" /></p>
+<p align="center"><a href="https://github.com/lovnishverma/nielit-meity-certificate-automation"><img src="./assets/certificate-automation.svg" width="100%" alt="Certificate automation pipeline: Excel roster, certificate render with QR, scorecard split, reconciliation by roll number, Mailjet bulk email; days to minutes" /></a></p>
 
 - **Problem** — Issuing credentials for each cohort took days of manual work: editing templates, generating QR codes, splitting a combined scorecard PDF, matching files by roll number and emailing hundreds of participants one by one.
 - **Solution** — Dual-track Django platform (Government Officer Training and Bootcamp) that runs the whole chain from an Excel roster to delivered email.
@@ -190,26 +197,55 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 </table>
 
 <details>
-<summary><strong>More projects</strong></summary>
+<summary><strong>🧠 Generative AI, LLMs &amp; Machine Learning</strong> · TalentIQ · Book Recommender · Diabetes Risk Predictor</summary>
 <br/>
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
 | **TalentIQ** | Resume parser with Gemini-based scoring and shortlisting emails | `Flask` `Gemini API` | [Repo](https://github.com/lovnishverma/ResumeDataExtractor) |
 | **Book Recommender** | Semantic plot search over 10K+ Goodreads titles | `Sentence-Transformers` | [Repo](https://github.com/lovnishverma/Book-Recommendations) · [Demo](https://lovnishverma-book-recommendations.hf.space) |
+| **Diabetes Risk Predictor** | Stacked ensemble with SHAP explanations | `XGBoost` `scikit-learn` | [Repo](https://github.com/lovnishverma/diabetes-streamlit) · [Demo](https://lovnishverma-diabetes.hf.space) |
+
+</details>
+
+<details>
+<summary><strong>👁️ Computer Vision &amp; Edge AI</strong> · Jetson Face Attendance · Emotion CNN · Brain Tumor MRI</summary>
+<br/>
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
 | **Jetson Face Attendance** | CUDA-accelerated face recognition on Jetson Nano/Orin (30+ FPS) | `Dlib (CUDA)` `SQLite` | [Repo](https://github.com/lovnishverma/FaceRecognition-Attendance) |
 | **Face & Emotion Attendance** | Multi-face recognition with a 7-class emotion CNN | `OpenCV` `Streamlit` | [Repo](https://github.com/lovnishverma/facial-sentiment-analysed-ai-attendance-tracker) · [App](https://faceemotionielit.streamlit.app) |
 | **Brain Tumor Detection** | MRI classifier (95%+ accuracy) behind a Flask API | `TensorFlow` `MongoDB` | [Repo](https://github.com/lovnishverma/huggingface-Braintumor-Flask) · [Demo](https://lovnishverma-braintumor.hf.space) |
-| **Diabetes Risk Predictor** | Stacked ensemble with SHAP explanations | `XGBoost` `scikit-learn` | [Repo](https://github.com/lovnishverma/diabetes-streamlit) · [Demo](https://lovnishverma-diabetes.hf.space) |
+
+</details>
+
+<details>
+<summary><strong>⛓️ Blockchain, IoT &amp; Web Platforms</strong> · CertiChain · Smart Lab · FutureSkills Portal · E-Commerce</summary>
+<br/>
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
 | **NIELIT Smart Lab** | ESP8266 appliance control, DHT11 monitoring, OTA updates | `Arduino C++` `REST` | [Repo](https://github.com/lovnishverma/nielit-smartlab) |
 | **CertiChain** | Ethereum DApp to issue, verify and revoke certificates | `Solidity` `Web3.js` | [Repo](https://github.com/lovnishverma/CertiChain) |
 | **FutureSkills PRIME Portal** | Nomination workflow with PDF/DOCX generation and bulk ZIP export | `Flask` `MongoDB` | [Repo](https://github.com/lovnishverma/futureskillsprime) · [App](https://futureskillsprime.onrender.com/) |
 | **G.K. Almirah** | WooCommerce store with PDF invoices and an AR room visualizer | `WooCommerce` `PHP 8.2` `WebRTC` | [Repo](https://github.com/lovnishverma/gkalmirah) · [Site](https://gkalmirah.com/) |
 | **JustBuying.in** | Custom-themed WooCommerce storefront | `WordPress` `MySQL` | [Repo](https://github.com/lovnishverma/justbuying) |
+
+</details>
+
+<details>
+<summary><strong>📚 Teaching &amp; Open Resources</strong> · 50+ Jupyter Notebooks · Lecture Decks &amp; Lab Manuals</summary>
+<br/>
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
 | **Python-Getting-Started** | 50+ teaching notebooks on Python, ML, CV and NLP | `Jupyter` | [Repo](https://github.com/lovnishverma/Python-Getting-Started) |
 | **Slidespptspdfs** | Lecture decks, lab manuals and workshop slides | `Slides` `PDF` | [Repo](https://github.com/lovnishverma/Slidespptspdfs) |
 
 </details>
+
+<p align="right"><a href="#top"><kbd>↑ Back to top</kbd></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -221,7 +257,7 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt=""> Research & Publications
 
-<p align="center"><img src="./assets/research.svg" width="100%" alt="Research timeline: 2024 two published, 2025 two published, 2026 one accepted, 2027 one provisionally accepted" /></p>
+<p align="center"><a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="./assets/research.svg" width="100%" alt="Research timeline: 2024 two published, 2025 two published, 2026 one accepted, 2027 one provisionally accepted" /></a></p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&labelColor=0B1020&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
@@ -258,6 +294,21 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 > **[IoT-Based Remote Control and Monitoring of Electrical Appliances](https://journal.nielit.edu.in/index.php/01/article/view/107)**<br/>
 > IJDT (NIELIT journal)<br/>
 > <img src="https://img.shields.io/badge/Published-16A34A?style=flat-square&labelColor=0B1020" alt="Published" /> <a href="https://github.com/lovnishverma/nielit-smartlab"><img src="https://img.shields.io/badge/Code-0B1020?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Code" /></a>
+
+<details>
+<summary><strong>📋 Indexed Identifiers &amp; Direct DOI Links</strong></summary>
+<br/>
+
+| Identifier / Work | Direct Link |
+| :-- | :-- |
+| **ORCID Profile** | [`0009-0009-3992-030X`](https://orcid.org/0009-0009-3992-030X) |
+| **SightLine (Zenodo Record)** | [`10.5281/zenodo.25022718`](https://doi.org/10.5281/zenodo.25022718) |
+| **Pioneering Advances in AI, ML &amp; Big Data (Springer)** | [`10.1007/978-981-96-9935-3_32`](https://doi.org/10.1007/978-981-96-9935-3_32) |
+| **Blockchain-Based Certificate Verification (Springer LNNS)** | [`10.1007/978-981-97-3601-0_36`](https://doi.org/10.1007/978-981-97-3601-0_36) |
+
+</details>
+
+<p align="right"><a href="#top"><kbd>↑ Back to top</kbd></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -414,6 +465,8 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 </p>
 </div>
 
+<p align="right"><a href="#top"><kbd>↑ Back to top</kbd></a></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
@@ -448,10 +501,14 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 
 <br/><br/>
 
+<a href="https://www.lovnishverma.in">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
   <img alt="Lovnish Verma — System Engineer @ IIT Ropar · lovnishverma.in" src="./assets/footer-dark.svg" width="100%" />
 </picture>
+</a>
+
+<p align="right"><a href="#top"><kbd>↑ Back to top</kbd></a></p>
 
 </div>
