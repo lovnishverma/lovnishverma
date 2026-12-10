@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation" aria-hidden="true">
+<style>
+.flow{stroke-dasharray:8 14;animation:f 1.4s linear infinite}
+.beam{animation:b 5s ease-in-out infinite}
+.pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes f{to{stroke-dashoffset:-44}}
+@keyframes b{0%{transform:translateX(30px)}50%{transform:translateX(1080px)}100%{transform:translateX(30px)}}
+@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.flow,.beam,.pulse{animation:none}}
+</style>
+<defs>
+<linearGradient id="divg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2" stop-opacity=".15"/><stop offset=".5" stop-color="#2563EB" stop-opacity=".75"/><stop offset="1" stop-color="#7C3AED" stop-opacity=".15"/></linearGradient>
+<linearGradient id="pkt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2" stop-opacity="0"/><stop offset=".5" stop-color="#0891B2" stop-opacity=".95"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+</defs>
+<line x1="20" y1="12" x2="1180" y2="12" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="20" y1="12" x2="1180" y2="12" stroke="url(#divg)" stroke-width="2"/>
+<line class="flow" x1="20" y1="12" x2="1180" y2="12" stroke="#0891B2" stroke-opacity=".45" stroke-width="1.5"/>
+<rect class="beam" x="0" y="10" width="90" height="4" rx="2" fill="url(#pkt)"/>
+<circle class="pulse" cx="20" cy="12" r="3.5" fill="#0891B2"/>
+<circle class="pulse" cx="1180" cy="12" r="3.5" fill="#7C3AED"/>
+</svg>

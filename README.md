@@ -8,10 +8,10 @@
 
 # Lovnish Verma
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=950&height=48&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Engineer+%7C+Ex-NIELIT+Ropar;Mission+RAFTAAR%3A+425+Schools+%C2%B7+23+Districts;Certificate+Issuance%3A+Days+%E2%86%92+Minutes;4+Published+%C2%B7+1+Accepted+%C2%B7+1+Provisional" alt="System Engineer @ IIT Ropar · AI/ML & Full-Stack Engineer · Ex-NIELIT Ropar" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=850&color=22D3EE&center=true&vCenter=true&width=950&height=48&lines=System+Engineer+%40+IIT+Ropar;AI%2FML+%26+Full-Stack+Developer+%C2%B7+Ropar+%2F+Chandigarh;Applied+GenAI+%C2%B7+Computer+Vision+%C2%B7+Edge+AI+%26+IoT;Blockchain+%26+Scalable+Web+Applications;4+Published+%C2%B7+1+Accepted+%C2%B7+1+Provisional+Research" alt="System Engineer @ IIT Ropar · AI/ML & Full-Stack Developer · Applied GenAI, Computer Vision, Edge AI/IoT & Blockchain" />
 
-I ship production AI and software systems at government scale: a platform running in **425 schools across all 23 districts of Punjab**<br/>
-and a credentialing pipeline that cut certificate issuance **from days to minutes**.
+**Lovnish Verma** is an Indian **System Engineer at IIT Ropar** and an **AI/ML & Full-Stack Developer** based in the **Ropar / Chandigarh** region.<br/>
+He specializes in **applied generative AI**, **computer vision**, **edge AI & IoT**, **blockchain**, and **scalable web applications**.
 
 <sub><i>Engineering principle: if it isn't deployed, measured and maintained, it isn't done.</i></sub>
 
@@ -47,7 +47,12 @@ and a credentialing pipeline that cut certificate issuance **from days to minute
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="engineering-impact"></a>
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> Engineering Impact
@@ -71,7 +76,12 @@ and a credentialing pipeline that cut certificate issuance **from days to minute
 
 <sub>Personal repositories, publications and freelance work on this profile are independent or from prior roles. They are not owned or endorsed by IIT Ropar.</sub>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="featured-projects"></a>
 
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="34" alt=""> Featured Projects
@@ -201,7 +211,12 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 
 </details>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="research--publications"></a>
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt=""> Research & Publications
@@ -244,7 +259,12 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 > IJDT (NIELIT journal)<br/>
 > <img src="https://img.shields.io/badge/Published-16A34A?style=flat-square&labelColor=0B1020" alt="Published" /> <a href="https://github.com/lovnishverma/nielit-smartlab"><img src="https://img.shields.io/badge/Code-0B1020?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Code" /></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="experience"></a>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Experience
@@ -266,7 +286,12 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 **🔬 AI/ML Engineer Intern** — NIELIT Ropar · *Apr 2023 – Oct 2023*
 - Built NLP, computer vision and predictive models and integrated them into Flask, Django, Streamlit and Gradio apps.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="technical-capabilities"></a>
 
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="32" alt=""> Technical Capabilities
@@ -312,7 +337,12 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&labelColor=0B1020&logo=ethereum&logoColor=white" alt="Ethereum" /> <img src="https://img.shields.io/badge/Web3.js-F16822?style=flat-square&labelColor=0B1020&logo=web3dotjs&logoColor=white" alt="Web3.js" /> <img src="https://img.shields.io/badge/DIDs-0B1020?style=flat-square&labelColor=0B1020" alt="DIDs" /><br/>
 <sub>Used in: CertiChain, DID accountability paper</sub>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="education--recognition"></a>
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt=""> Education & Recognition
@@ -332,7 +362,12 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 - Certificate of Competency: AI on Jetson Nano — NVIDIA · Nov 2025
 - CyberShikshaa Fundamentals — Microsoft & DSCI · 2025
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="github-activity"></a>
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> GitHub Activity
@@ -379,7 +414,12 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 </p>
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
 <a id="contact"></a>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt=""> Contact
@@ -405,5 +445,13 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 [![GitHub Sponsors](https://img.shields.io/badge/💖%20Sponsor-0A0A0A?style=for-the-badge&logo=github-sponsors&logoColor=EA4AAA)](https://github.com/sponsors/lovnishverma)
 
 <sub>Ropar / Chandigarh, Punjab, India 🇮🇳</sub>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Lovnish Verma — System Engineer @ IIT Ropar · lovnishverma.in" src="./assets/footer-dark.svg" width="100%" />
+</picture>
 
 </div>

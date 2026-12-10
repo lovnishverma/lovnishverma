@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="ft fd">
+<title id="ft">Lovnish Verma — Profile Footer</title>
+<desc id="fd">Animated wave banner closing Lovnish Verma's GitHub profile: System Engineer at IIT Ropar, AI/ML and Full-Stack Developer.</desc>
+<style>
+.m{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
+.w1{animation:w1 7s ease-in-out infinite}
+.w2{animation:w2 9s ease-in-out infinite}
+.p1{animation:p 2.8s ease-in-out infinite}
+.p2{animation:p 2.8s ease-in-out 1.4s infinite}
+@keyframes w1{0%,100%{transform:translateX(0)}50%{transform:translateX(-48px)}}
+@keyframes w2{0%,100%{transform:translateX(-40px)}50%{transform:translateX(12px)}}
+@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.w1,.w2,.p1,.p2{animation:none}}
+</style>
+<defs>
+<linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F9FF"/><stop offset="1" stop-color="#E6EEFC"/></linearGradient>
+<linearGradient id="waveg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891B2"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+<clipPath id="clipF"><rect width="1200" height="120" rx="16"/></clipPath>
+</defs>
+<rect width="1200" height="120" rx="16" fill="url(#fbg)"/>
+<g clip-path="url(#clipF)">
+  <path class="w2" d="M-80 68 Q120 28 320 68 T720 68 T1120 68 T1520 68 L1520 140 L-80 140 Z" fill="url(#waveg)" fill-opacity=".14"/>
+  <path class="w1" d="M-80 78 Q120 44 320 78 T720 78 T1120 78 T1520 78 L1520 140 L-80 140 Z" fill="url(#waveg)" fill-opacity=".22"/>
+  <path class="w1" d="M-80 78 Q120 44 320 78 T720 78 T1120 78 T1520 78" fill="none" stroke="url(#waveg)" stroke-width="2" stroke-opacity=".75"/>
+</g>
+<circle class="p1" cx="76" cy="34" r="3" fill="#0891B2"/>
+<circle class="p2" cx="152" cy="24" r="2" fill="#7C3AED"/>
+<circle class="p2" cx="1048" cy="26" r="2.5" fill="#2563EB"/>
+<circle class="p1" cx="1124" cy="38" r="3" fill="#0891B2"/>
+<text x="600" y="50" text-anchor="middle" class="m" font-size="14" font-weight="700" fill="#0F172A">SYSTEM ENGINEER @ IIT ROPAR  //  AI/ML &amp; FULL-STACK DEVELOPER</text>
+<text x="600" y="76" text-anchor="middle" class="m" font-size="12" fill="#475569">lovnishverma.in  ·  Ropar / Chandigarh, India</text>
+</svg>
