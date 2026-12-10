@@ -64,7 +64,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="32" alt=""> Engineering Impact
 
-<p align="center"><a href="https://www.lovnishverma.in"><img src="./assets/impact-dashboard.svg" width="100%" alt="Engineering impact: 425 schools across 23 districts on Mission RAFTAAR; 81,800+ lines of code in 236+ files; certificate issuance cut from days to minutes; 800+ students and 400+ officials trained; research 4 published, 1 accepted, 1 provisionally accepted; 2nd runner-up of 1,552 teams at Paranox 2.0" /></a></p>
+<p align="center"><a href="https://www.lovnishverma.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dashboard.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/impact-dashboard-light.svg" /><img src="./assets/impact-dashboard.svg" width="100%" alt="Engineering impact: 425 schools across 23 districts on Mission RAFTAAR; 81,800+ lines of code in 236+ files; certificate issuance cut from days to minutes; 800+ students and 400+ officials trained; research 4 published, 1 accepted, 1 provisionally accepted; 2nd runner-up of 1,552 teams at Paranox 2.0" /></picture></a></p>
 
 <details>
 <summary>What these numbers represent</summary>
@@ -96,7 +96,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 🚀 Mission RAFTAAR — Statewide LMS & Digital Innovation Portal
 <sub>Project authority: Department of School Education, Govt. of Punjab · Implementation partner: NIELIT Ropar · Developed during my NIELIT tenure</sub>
 
-<p align="center"><a href="https://missionraftaar.org/"><img src="./assets/mission-raftaar.svg" width="100%" alt="Mission RAFTAAR modules: LMS, proctored assessments, DISC profiling, tech fair judging, 6-tier RBAC; 425 schools, 23 districts, 81,800+ lines of code" /></a></p>
+<p align="center"><a href="https://missionraftaar.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mission-raftaar.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/mission-raftaar-light.svg" /><img src="./assets/mission-raftaar.svg" width="100%" alt="Mission RAFTAAR modules: LMS, proctored assessments, DISC profiling, tech fair judging, 6-tier RBAC; 425 schools, 23 districts, 81,800+ lines of code" /></picture></a></p>
 
 <p>
   <img src="https://img.shields.io/badge/PHP%208-777BB4?style=for-the-badge&labelColor=0B1020&logo=php&logoColor=white" alt="PHP 8" />
@@ -118,7 +118,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 👁️ SightLine — Scene-Change Gating for Assistive Vision-Language Models
 <sub>Research + implementation · Provisionally accepted at NICEDT-2027 (oral)</sub>
 
-<p align="center"><a href="https://github.com/lovnishverma/sightline"><img src="./assets/sightline.svg" width="100%" alt="SightLine pipeline: camera frame compared with last narrated frame, priority-weighted gate, Florence-2 VLM (PyTorch FP16), audio narration; unchanged scenes skip the VLM call" /></a></p>
+<p align="center"><a href="https://github.com/lovnishverma/sightline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sightline.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/sightline-light.svg" /><img src="./assets/sightline.svg" width="100%" alt="SightLine pipeline: camera frame compared with last narrated frame, priority-weighted gate, Florence-2 VLM (PyTorch FP16), audio narration; unchanged scenes skip the VLM call" /></picture></a></p>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=0B1020&logo=python&logoColor=white" alt="Python" />
@@ -141,7 +141,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 🤖 NIELIT AI Assistant — Domain-Grounded Small Language Model
 <sub>Built at NIELIT Ropar</sub>
 
-<p align="center"><a href="https://lovnishverma-nielit-assistant.hf.space"><img src="./assets/ai-assistant.svg" width="100%" alt="NIELIT AI Assistant pipeline: curated institutional data, LoRA fine-tuning of Llama-3.2-1B, Gradio streaming chat, CPU-only inference" /></a></p>
+<p align="center"><a href="https://lovnishverma-nielit-assistant.hf.space"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-assistant.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ai-assistant-light.svg" /><img src="./assets/ai-assistant.svg" width="100%" alt="NIELIT AI Assistant pipeline: curated institutional data, LoRA fine-tuning of Llama-3.2-1B, Gradio streaming chat, CPU-only inference" /></picture></a></p>
 
 - **Problem** — General-purpose chatbots hallucinate institution-specific details such as courses, procedures and contacts.
 - **Solution** — LoRA fine-tuning of Llama-3.2-1B on curated institutional knowledge, served through streaming Gradio chat with **CPU-only** inference.
@@ -155,7 +155,7 @@ He specializes in **applied generative AI**, **computer vision**, **edge AI & Io
 ### 🎓 FutureSkills PRIME Certificate Automation
 <sub>MeitY & NASSCOM FutureSkills PRIME programmes · Built at NIELIT as lead developer</sub>
 
-<p align="center"><a href="https://github.com/lovnishverma/nielit-meity-certificate-automation"><img src="./assets/certificate-automation.svg" width="100%" alt="Certificate automation pipeline: Excel roster, certificate render with QR, scorecard split, reconciliation by roll number, Mailjet bulk email; days to minutes" /></a></p>
+<p align="center"><a href="https://github.com/lovnishverma/nielit-meity-certificate-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/certificate-automation.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/certificate-automation-light.svg" /><img src="./assets/certificate-automation.svg" width="100%" alt="Certificate automation pipeline: Excel roster, certificate render with QR, scorecard split, reconciliation by roll number, Mailjet bulk email; days to minutes" /></picture></a></p>
 
 - **Problem** — Issuing credentials for each cohort took days of manual work: editing templates, generating QR codes, splitting a combined scorecard PDF, matching files by roll number and emailing hundreds of participants one by one.
 - **Solution** — Dual-track Django platform (Government Officer Training and Bootcamp) that runs the whole chain from an Excel roster to delivered email.
@@ -257,7 +257,7 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt=""> Research & Publications
 
-<p align="center"><a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="./assets/research.svg" width="100%" alt="Research timeline: 2024 two published, 2025 two published, 2026 one accepted, 2027 one provisionally accepted" /></a></p>
+<p align="center"><a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-light.svg" /><img src="./assets/research.svg" width="100%" alt="Research timeline: 2024 two published, 2025 two published, 2026 one accepted, 2027 one provisionally accepted" /></picture></a></p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&labelColor=0B1020&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
@@ -349,7 +349,7 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 <sub>Limited to tools used in shipped or published work.</sub>
 
 **🧠 AI / Machine Learning**<br/>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" alt="Python, TensorFlow, PyTorch, scikit-learn" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=light" /><img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" alt="Python, TensorFlow, PyTorch, scikit-learn" /></picture>
 <img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&labelColor=0B1020" alt="XGBoost" /> <img src="https://img.shields.io/badge/SHAP-0B1020?style=flat-square&labelColor=0B1020" alt="SHAP" /> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&labelColor=0B1020&logo=keras&logoColor=white" alt="Keras" /><br/>
 <sub>Used in: Brain Tumor Detection, Diabetes Risk Predictor, emotion CNN</sub>
 
@@ -359,32 +359,32 @@ Multi-tenant Android + web gate-pass app: multi-level approval, HMAC-SHA256-sign
 <sub>Used in: NIELIT AI Assistant, TalentIQ, Book Recommender</sub>
 
 **👁️ Computer Vision & Edge AI**<br/>
-<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=opencv&theme=light" /><img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" /></picture>
 <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&labelColor=0B1020" alt="YOLOv8" /> <img src="https://img.shields.io/badge/Florence--2-8B5CF6?style=flat-square&labelColor=0B1020" alt="Florence-2" /> <img src="https://img.shields.io/badge/Dlib%20%28CUDA%29-0B1020?style=flat-square&labelColor=0B1020" alt="Dlib (CUDA)" /> <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&labelColor=0B1020&logo=nvidia&logoColor=white" alt="NVIDIA Jetson" /><br/>
 <sub>Used in: SightLine, SmartLane AI, Jetson Face Attendance</sub>
 
 **🧩 Backend & Full-Stack**<br/>
-<img src="https://skillicons.dev/icons?i=django,flask,php,js,html,css,flutter,dart,wordpress&theme=dark" alt="Django, Flask, PHP, JavaScript, HTML, CSS, Flutter, Dart, WordPress" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,flask,php,js,html,css,flutter,dart,wordpress&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=django,flask,php,js,html,css,flutter,dart,wordpress&theme=light" /><img src="https://skillicons.dev/icons?i=django,flask,php,js,html,css,flutter,dart,wordpress&theme=dark" alt="Django, Flask, PHP, JavaScript, HTML, CSS, Flutter, Dart, WordPress" /></picture>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=0B1020&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&labelColor=0B1020" alt="Gradio" /><br/>
 <sub>Used in: Mission RAFTAAR, certificate automation, AMD GatePass, G.K. Almirah</sub>
 
 **🗄️ Data**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=dark" alt="MySQL, MongoDB, SQLite, Firebase" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=light" /><img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=dark" alt="MySQL, MongoDB, SQLite, Firebase" /></picture>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&labelColor=0B1020&logo=pandas&logoColor=white" alt="pandas" /><br/>
 <sub>Used in: Mission RAFTAAR, FutureSkills PRIME Portal, AMD GatePass</sub>
 
 **☁️ Cloud & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=githubactions,git,linux&theme=dark" alt="GitHub Actions, Git, Linux" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions,git,linux&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions,git,linux&theme=light" /><img src="https://skillicons.dev/icons?i=githubactions,git,linux&theme=dark" alt="GitHub Actions, Git, Linux" /></picture>
 <img src="https://img.shields.io/badge/Hugging%20Face%20Spaces-FFD21E?style=flat-square&labelColor=0B1020&logo=huggingface&logoColor=black" alt="Hugging Face Spaces" /> <img src="https://img.shields.io/badge/Firebase%20Hosting-DD2C00?style=flat-square&labelColor=0B1020&logo=firebase&logoColor=white" alt="Firebase Hosting" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&labelColor=0B1020&logo=render&logoColor=black" alt="Render" /><br/>
 <sub>Used in: Live demos, this profile's metric workflows</sub>
 
 **📡 IoT & Embedded**<br/>
-<img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" alt="Arduino, C++" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arduino,cpp&theme=light" /><img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" alt="Arduino, C++" /></picture>
 <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&labelColor=0B1020&logo=espressif&logoColor=white" alt="ESP8266" /> <img src="https://img.shields.io/badge/OTA%20updates-0B1020?style=flat-square&labelColor=0B1020" alt="OTA updates" /><br/>
 <sub>Used in: NIELIT Smart Lab</sub>
 
 **⛓️ Blockchain**<br/>
-<img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Solidity" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=solidity&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=solidity&theme=light" /><img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Solidity" /></picture>
 <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&labelColor=0B1020&logo=ethereum&logoColor=white" alt="Ethereum" /> <img src="https://img.shields.io/badge/Web3.js-F16822?style=flat-square&labelColor=0B1020&logo=web3dotjs&logoColor=white" alt="Web3.js" /> <img src="https://img.shields.io/badge/DIDs-0B1020?style=flat-square&labelColor=0B1020" alt="DIDs" /><br/>
 <sub>Used in: CertiChain, DID accountability paper</sub>
 
