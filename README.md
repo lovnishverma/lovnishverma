@@ -7,11 +7,13 @@
     <img src="./assets/banner-dark.svg" width="100%" alt="Lovnish Verma — System Engineer at IIT Ropar, applied AI/ML and full-stack software engineer" />
   </picture>
 
-  # Lovnish Verma
+  <h1>Lovnish Verma</h1>
 
-  **System Engineer @ IIT Ropar · Applied AI/ML & Full-Stack Software Engineer**
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=System+Engineer+%40+IIT+Ropar;Institutional+software+%C2%B7+Full-stack+systems;Applied+GenAI+%C2%B7+Computer+Vision+%C2%B7+Edge+AI;IoT+%C2%B7+Decentralized+Identity+%C2%B7+Applied+Research" alt="System Engineer at IIT Ropar. Full-stack systems, applied AI, computer vision, edge AI, IoT and research" />
 
-  I design and build practical software systems across **institutional applications, applied AI/ML, generative AI, computer vision, edge AI, IoT, and web platforms**. My work ranges from engineering production-oriented applications and automating operational workflows to experimenting with machine-learning systems and publishing applied research.
+  <p><strong>System Engineer @ IIT Ropar · Applied AI/ML &amp; Full-Stack Software Engineer</strong></p>
+
+  <p>I build software that has to work for real users: statewide education platforms, cohort-scale automation, mobile approval systems, and applied AI that runs under tight compute limits.</p>
 
   <p>
     <a href="https://www.lovnishverma.in">Portfolio</a> ·
@@ -19,6 +21,9 @@
     <a href="https://scholar.google.com/citations?user=shVaSG4AAAAJ&amp;hl=en">Google Scholar</a> ·
     <a href="https://orcid.org/0009-0009-3992-030X">ORCID</a> ·
     <a href="https://huggingface.co/lovnishverma">Hugging Face</a> ·
+    <a href="https://www.kaggle.com/lovnishverma">Kaggle</a> ·
+    <a href="https://medium.com/@lovnishverma">Medium</a> ·
+    <a href="https://www.youtube.com/@lovnishverma">YouTube</a> ·
     <a href="mailto:princelv84@gmail.com">Email</a>
   </p>
 
@@ -29,6 +34,12 @@
   </p>
 
   <sub>Engineering principle: if it isn't deployed, measured, and maintained, it isn't done.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
+  <img src="./assets/now-dark.svg" width="100%" alt="Current role, active research and specialisation" />
+</picture>
 </div>
 
 ---
@@ -37,7 +48,7 @@
 
 - [About](#about)
 - [Engineering impact](#engineering-impact)
-- [Featured projects](#featured-projects)
+- [Featured projects](#featured-projects): [Mission RAFTAAR](#mission-raftaar) · [SightLine](#sightline) · [NIELIT AI Assistant](#nielit-assistant) · [Certificate automation](#certificates) · [SmartLane AI](#smartlane) · [AMD GatePass](#gatepass)
 - [Additional projects](#additional-projects)
 - [Research and publications](#research--publications)
 - [Professional experience](#professional-experience)
@@ -95,6 +106,7 @@ The figures below summarise the reach and outcomes of selected projects and prof
 | **1,200+ students and government officials trained** | Training activity at NIELIT Ropar, comprising 800+ students and 400+ government officials across 19+ government polytechnics. |
 | **Days reduced to minutes** | The end-to-end processing time for FutureSkills PRIME cohort certificate and scorecard issuance after automating the previously manual workflow. |
 | **2nd runner-up among 1,552 teams** | SmartLane AI at the Paranox 2.0 National Hackathon. This was a team project. |
+| **Smart India Hackathon 2025 evaluator** | An invited judging role at the national innovation hackathon (December 2025): assessing participants' work, not competing. |
 | **4 published · 1 accepted · 1 provisionally accepted** | Research contributions across applied AI, machine learning, blockchain, IoT, and assistive vision-language systems. See the [research section](#research--publications) for individual records and statuses. |
 
 <details>
@@ -113,7 +125,9 @@ The figures below summarise the reach and outcomes of selected projects and prof
 
 ## Featured projects
 
-The projects below are presented in more detail because they demonstrate different parts of my engineering work: statewide application development, assistive AI research, small-language-model deployment, and business-process automation.
+The projects below are presented in more detail because they demonstrate different parts of my engineering work: statewide application development, assistive AI research, small-language-model deployment, business-process automation, applied computer vision, and mobile systems.
+
+<a id="mission-raftaar"></a>
 
 ### 1. Mission RAFTAAR — Statewide LMS & Digital Innovation Portal
 
@@ -133,6 +147,10 @@ The projects below are presented in more detail because they demonstrate differe
 
 Mission RAFTAAR was developed to support learning, assessment, student profiling, and digital innovation activities across government schools in Punjab. The requirement was not simply to create a course website: the platform needed to support multiple types of users and workflows, including school-level activity, assessments, administration, and the state's Digital Innovation Fair.
 
+**Why it matters**
+
+Fair results decide which student teams advance, and school records must stay with the right role. Errors in scoring, access or submission handling affect real students and teachers across 23 districts. The programme name expands to *Robotics and AI Framework for Teachers Advancement and Academia Readiness*.
+
 **The engineering challenge**
 
 The platform brought several operational workflows into one system. These workflows had different access requirements and data-handling needs. The application therefore needed a modular structure, role-based permissions, consistent database access, and interfaces that could support users operating across a statewide programme.
@@ -146,9 +164,26 @@ The platform brought several operational workflows into one system. These workfl
 - **TV kiosk mode:** a display-oriented mode for presenting event and scoring information.
 - **Role-based administration:** a six-tier role-based access-control structure to separate access and responsibilities across the platform.
 
+- **Certificate verification:** public verification of issued certificates.
+- **Bilingual PWA:** English/Punjabi interface, dark mode, web app manifest and service-worker offline support.
+- **Community and operations:** forums, technical blog, mentoring, helpdesk tickets, bulk CSV importers, attendance, webinars, surveys and travel claims.
+
+**System architecture**
+
+```mermaid
+flowchart LR
+    U["Students · Teachers · Judges<br/>District officers · Admins"] --> G["Role checks · CSRF · audit logs"]
+    G --> L["LMS · proctored quizzes<br/>ZIP course packager"]
+    G --> F["Innovation Fair<br/>rubric judging · kiosk"]
+    G --> O["Administration · helpdesk<br/>community"]
+    L --> D[("MySQL via PDO<br/>prepared statements")]
+    F --> D
+    O --> D
+```
+
 **My role and contribution**
 
-I worked on the platform's architecture and development during my NIELIT Ropar tenure. My work included implementing application modules, connecting user-facing workflows with the database, and improving the way the backend handled repeated data access. I also worked on security and consistency measures that are important in a multi-user institutional application.
+As Project Engineer and Lead Developer, I worked on the platform's architecture and development during my NIELIT Ropar tenure. My work included implementing application modules, connecting user-facing workflows with the database, and improving the way the backend handled repeated data access. I also worked on security and consistency measures that are important in a multi-user institutional application.
 
 Examples of engineering work included:
 
@@ -158,13 +193,23 @@ Examples of engineering work included:
 - Improving bulk data retrieval and hydration to reduce repeated lookups and avoid N+1 query patterns.
 - Structuring the platform into modules so that different programme workflows could be developed and maintained within one application.
 
+**Engineering decisions worth noting**
+
+| Problem | Decision |
+| :-- | :-- |
+| Live scores could crown winners before review | Provisional candidates are kept separate from declared winners; a District Nodal Officer must authorise the declaration. |
+| One mentor or school submitting several teams | Each participant-project pair has its own evaluation identity, with in-place editing to avoid duplicates. |
+| N+1 queries in leaderboards and analytics | Bulk associative hydration maps with constant-time lookup, plus explicit index hints. |
+| Admins previewing lessons skewing rankings | Preview mode is isolated and never awards XP. |
+| Deployment drift | No Composer or Webpack build step: plain PHP, CSS and JavaScript. |
+
 **Technology stack**
 
 `PHP 8` `MySQL` `PDO` `JavaScript` `HTML` `CSS` `Progressive Web App`
 
 **Reported reach and scale**
 
-The platform is reported to support **425 government schools across all 23 districts of Punjab**: 356 PM SHRI schools and 69 GSSS schools. The reported implementation comprises **236+ files and 81,800+ lines of code**.
+The platform is reported to support **425 government schools across all 23 districts of Punjab**: 356 PM SHRI schools and 69 GSSS schools. The reported implementation comprises **236+ files and 81,800+ lines of code**, with 60+ database entities. The Digital Innovation Fair covers all 23 districts and leads to 69 state qualifiers.
 
 **Project links**
 
@@ -172,9 +217,11 @@ The platform is reported to support **425 government schools across all 23 distr
 
 ---
 
+<a id="sightline"></a>
+
 ### 2. SightLine — Reference-Anchored Scene-Change Gating for Assistive Vision-Language Models
 
-<sub>Research and implementation · Provisionally accepted for oral presentation at NICEDT-2027</sub>
+<sub>Research and implementation · Provisionally accepted for oral presentation at NICEDT-2027 · Co-authored with Prateek Dhar Dwivedi, Anita Budhiraja and Sarwan Singh</sub>
 
 <p align="center">
   <a href="https://github.com/lovnishverma/sightline">
@@ -188,41 +235,46 @@ The platform is reported to support **425 government schools across all 23 distr
 
 **Research motivation**
 
-Assistive vision systems can use a camera and a vision-language model (VLM) to describe the user's surroundings. In a live camera feed, however, many consecutive frames may show substantially the same scene. Running an expensive VLM on every incoming frame can use unnecessary compute and produce repetitive narration that adds little new information for blind and low-vision users.
+A live camera produces many near-identical frames. Running a vision-language model (VLM) on all of them costs energy, drops frames on a single worker and repeats narration to blind and low-vision (BLV) users. The research question is how much gating logic is actually needed in front of the model.
 
-**Proposed approach**
+**Approach and architecture**
 
-SightLine introduces a **reference-anchored scene-change gating** approach. Instead of treating every new frame as an independent request for narration, the system compares an incoming frame against the last frame that was actually narrated. A priority-weighted gate then determines whether a meaningful change justifies invoking the VLM again.
+Each frame is compared with the last *narrated* reference. A priority gate combines dead-zone dHash, an RGB histogram, 4×4 ROI pooling and a lexical hazard latch, with an adaptive heartbeat watchdog so that long quiet stretches still get checked.
 
-When the scene has not changed enough to warrant a new description, the system can skip the VLM call. When a relevant change is detected, the frame is passed to the vision-language pipeline and the resulting description is prepared for audio narration. Anchoring comparisons to the last narrated frame is intended to prevent small, repeated frame changes from continually shifting the reference point without a corresponding user-facing update.
+```mermaid
+flowchart LR
+    C["Camera frame"] --> P["Priority gate<br/>vs. narrated reference"]
+    W["Heartbeat watchdog"] --> P
+    P -- "no change" --> S["Skip VLM call"]
+    P -- "change or heartbeat" --> V["Florence-2 (FP16)"]
+    V --> Q["Audio queue + TTS"]
+```
 
-**Implementation and my contribution**
+**What the study found**
 
-I designed the gating approach and implemented the assistive pipeline using PyTorch and Florence-2. The application brings together frame processing, scene-change evaluation, VLM inference, and queued text-to-speech narration. A Gradio interface provides the user-facing interaction layer.
+The system was compared with simpler gating baselines on 328 public videos (about 3 hours), with equal-budget tuning and held-out evaluation.
 
-The implementation described in the project uses:
+- The **frame-count watchdog**, more than the change detector, drives how reliably events get an accepted model pass.
+- **Simpler one-in-flight baselines with the same watchdog outperformed the multi-factor SightLine gate** on this public data.
+- Reporting that negative result, with a claims ledger and verification script, is part of the contribution.
 
-- **OpenCV** for camera-frame and image-processing operations.
-- **PyTorch and Florence-2** for vision-language inference.
-- **Reference-frame comparison and priority-weighted gating** to decide when another inference call is warranted.
-- **Queued text-to-speech narration** to deliver generated descriptions as audio.
-- **Gradio** for the application interface.
+**My contribution**
 
-I also co-authored the research paper and prepared the implementation and evaluation material reported in the paper and its associated project record.
+I designed the gating approach, implemented the PyTorch and Florence-2 pipeline with queued narration and a Gradio interface, and co-authored the paper.
+
+**Limitations**
+
+Evaluated on workstation hardware and public datasets. It is not field-validated, not a certified mobility or medical aid, not measured on a physical Jetson Orin Nano, and not yet tested with BLV participants.
 
 **Technology stack**
 
 `Python` `PyTorch` `Florence-2` `OpenCV` `Gradio` `Text-to-Speech`
 
-**Research status**
-
-The work is **provisionally accepted for oral presentation at NICEDT-2027**. The conference record also indicates that proceedings may be considered for Springer Lecture Notes in Networks and Systems (LNNS); this should not be interpreted as confirmation that a Springer chapter has already been published.
-
-**Project and research links**
-
-[GitHub repository](https://github.com/lovnishverma/sightline) · [Zenodo record / DOI](https://doi.org/10.5281/zenodo.25022718)
+[Repository](https://github.com/lovnishverma/sightline) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25022718)
 
 ---
+
+<a id="nielit-assistant"></a>
 
 ### 3. NIELIT AI Assistant — Domain-Grounded Small Language Model
 
@@ -238,6 +290,19 @@ The NIELIT AI Assistant explores a smaller, institution-focused language-model d
 
 An important deployment constraint was CPU-only inference. The project therefore focused on a small model and a deployment path that did not require a dedicated inference GPU for the running application.
 
+**Architecture**
+
+```mermaid
+flowchart LR
+    A["Curated institutional data"] --> B["LoRA fine-tuning<br/>Unsloth · Llama 3.2 1B"]
+    B --> C["GGUF q4_k_m<br/>llama.cpp"]
+    C --> D["llama-cpp-python<br/>streaming Gradio chat"]
+```
+
+**Implementation notes**
+
+The central constraint was fitting a domain-adapted model onto CPU hardware with no paid external API. LoRA keeps adaptation small, and 4-bit GGUF quantisation reduces the memory needed to serve it. A 1B model can still give wrong answers, so fees and contacts should be checked against official sources.
+
 **My contribution**
 
 I worked on curating the institutional dataset, developing the fine-tuning workflow, and deploying the assistant. This involved preparing the domain material for model adaptation and connecting the resulting model to an application through which users could interact with it.
@@ -248,13 +313,23 @@ I worked on curating the institutional dataset, developing the fine-tuning workf
 
 **Project links**
 
-[GitHub repository](https://github.com/lovnishverma/NIELIT-Assistant) · [Live demo](https://lovnishverma-nielit-assistant.hf.space)
+[GitHub repository](https://github.com/lovnishverma/NIELIT-Assistant) · [Live demo](https://lovnishverma-nielit-assistant.hf.space) · [Model weights](https://huggingface.co/LovnishVerma/nielit-ropar-GGUF) · [Training notebook](https://colab.research.google.com/drive/12X-fsk72r97MJvUZBfWDbZMkGOirS4l-?usp=sharing) · [Technical article](https://lovnish.medium.com/optimizing-small-language-models-for-edge-deployment-a-pipeline-for-fine-tuning-and-quantizing-79a98fe765d4)
 
 ---
+
+<a id="certificates"></a>
 
 ### 4. FutureSkills PRIME — Certificate and Scorecard Automation
 
 <sub>MeitY and NASSCOM FutureSkills PRIME programmes · Built at NIELIT Ropar</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/certificate-automation.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/certificate-automation-light.svg" />
+  <img src="./assets/certificate-automation.svg" width="100%" alt="Certificate automation pipeline" />
+</picture>
+</p>
 
 **Problem**
 
@@ -272,6 +347,10 @@ The workflow included:
 4. **Participant reconciliation:** matching generated files to participants using their roll numbers.
 5. **Email delivery:** distributing the resulting certificates and scorecards through a bulk email workflow using Mailjet.
 
+**Architecture and implementation**
+
+The two tracks are isolated Django projects, each with its own models, template coordinates, font rules and email content. OpenCV and Pillow render names and QR codes at fixed positions, PyPDF2 splits the combined scorecard PDF in two-page pairs, a roll-number reconciliation step reports missing files before anything is sent, and Mailjet's REST API (v3.1) delivers the email.
+
 **My contribution**
 
 I designed and implemented the platform end to end, with approximately **2,600 lines of Python across both tracks**. The work involved connecting spreadsheet input, document generation, PDF processing, record matching, and email delivery into a repeatable process.
@@ -282,7 +361,7 @@ The end-to-end cohort issuance workflow was reduced from **days to minutes**, re
 
 **Technology stack**
 
-`Python` `Django` `Excel processing` `PDF processing` `QR codes` `Mailjet`
+`Python` `Django` `OpenCV` `Pillow` `PyPDF2` `QR codes` `Mailjet`
 
 **Project link**
 
@@ -292,48 +371,69 @@ The end-to-end cohort issuance workflow was reduced from **days to minutes**, re
 
 ---
 
+<a id="smartlane"></a>
+
+### 5. SmartLane AI — Intelligent Traffic Signal Management
+
+<sub>Paranox 2.0 National Hackathon (TechXNinjas) · Team SourceCode · 2nd runner-up among 1,552 teams</sub>
+
+**Problem and why it matters.** Fixed signal cycles ignore how busy each approach actually is, and can hold an ambulance behind a queue.
+
+**Approach.** The application takes images of four approaches (North, East, South, West), counts vehicles with YOLOv8 and sets signal priority from the observed density. Emergency-vehicle detection layers a manual override, YOLO with colour signatures, a CNN classifier, red/white pattern checks and text recognition; a detection extends the green phase.
+
+```mermaid
+flowchart LR
+    I["4 approach images"] --> Y["YOLOv8 vehicle counts"]
+    I --> E["Emergency detection layers"]
+    Y --> T["Signal timing"]
+    E --> T
+    T --> D["Streamlit dashboard + report"]
+```
+
+**Contribution and outcome.** This was a team build, and the award belongs to the team. It is a hackathon prototype, not a deployed traffic controller.
+
+**Technologies:** `Python` `YOLOv8` `OpenCV` `CNN` `Streamlit`
+
+[Repository](https://github.com/lovnishverma/SMARTLANE-AI) · [Live demo](https://paranox-sourcecode.hf.space)
+
+---
+
+<a id="gatepass"></a>
+
+### 6. AMD GatePass — Multi-Tenant Android and Web Gate-Pass System
+
+<sub>Client project for <a href="https://play.google.com/store/apps/developer?id=Rahul+Dilip+Pawar">Rahul Dilip Pawar</a> · Designed and built end to end</sub>
+
+**Problem and why it matters.** Paper exit registers are hard to audit, and campuses and hostels need to know who is out and who authorised it.
+
+**Lifecycle**
+
+```mermaid
+flowchart LR
+    A["Apply"] --> B["Approval chain"] --> C["HMAC-SHA256 signed QR"] --> D["Atomic OUT"] --> E["Atomic IN"]
+    D -- "overdue" --> F["Escalation"]
+```
+
+**Architecture.** Flutter with Riverpod on Android and web, backed by Firebase with no custom server. Firestore security rules enforce roles and the pass state machine on the server side, and Cloud Functions run idempotent overdue escalation.
+
+**Security and reliability.** Signed QR payloads resist tampering, atomic transitions guard against double scans, and tenant data is separated. Audit records can be exported.
+
+**Scale and testing.** About 28,700 lines of Dart across 141 files, with 127 unit tests and 36 security-rules tests, as recorded in the project showcase.
+
+**Technologies:** `Flutter` `Dart` `Firebase` `Cloud Functions` `Riverpod` `HMAC-SHA256`
+
+[Architecture showcase](https://github.com/lovnishverma/AMD-GatePass-Android) · [Google Play](https://play.google.com/store/apps/details?id=com.amd.gatepass) · [Web app](https://amd-gatepass.web.app)
+
+---
+
 <a id="additional-projects"></a>
 
 ## Additional projects
 
 The projects in this section cover machine learning, computer vision, mobile and web development, IoT, blockchain, and teaching resources. Some are academic or personal projects; others were developed as team projects or client work. Each description identifies the principal functionality and the relevant public link.
 
-### SmartLane AI — Intelligent Traffic Signal Management
-
-<sub>Paranox 2.0 National Hackathon · 2nd runner-up among 1,552 teams · Team project</sub>
-
-SmartLane AI explores computer-vision-assisted traffic signal management at a four-way intersection. The system uses YOLOv8 and OpenCV to estimate vehicle density on each approach and uses the observed traffic conditions to adjust signal timing. It also includes priority handling for detected emergency vehicles, with the goal of reducing unnecessary waiting when emergency traffic is present.
-
-The project combined object detection, frame processing, traffic-density estimation, and a Streamlit interface for presenting the system. It was developed as a hackathon team project and received the **2nd runner-up position among 1,552 participating teams** at Paranox 2.0.
-
-**Technologies:** `YOLOv8` `OpenCV` `Python` `Streamlit`
-
-[Repository](https://github.com/lovnishverma/SMARTLANE-AI) · [Live demo](https://paranox-sourcecode.hf.space)
-
----
-
-### AMD GatePass — Multi-Tenant Android and Web Gate-Pass Application
-
-<sub>Client project</sub>
-
-AMD GatePass is a gate-pass management application built for Android and web. It digitises the process of creating a pass, routing it through multi-level approval, and recording a person's exit and return. The application is designed around auditable movement records rather than relying only on a manually issued paper pass.
-
-Key workflows and implementation elements include:
-
-- **Multi-level approval:** a pass can move through the configured approval workflow before it is authorised.
-- **QR-based pass validation:** QR passes are signed using HMAC-SHA256 so that the application can validate the pass data during scanning.
-- **OUT/IN scan handling:** scans record exit and return events, with atomic handling intended to protect the state transition from inconsistent updates.
-- **Overdue escalation:** workflows support escalation when a pass remains out beyond the expected return condition.
-- **Audit and reporting:** records can be exported for review and operational tracking.
-- **Multi-tenant structure:** the application supports separate tenant contexts across the mobile and web experience.
-
-I designed and built the application end to end, including its mobile application workflows and backend integration.
-
-**Technologies:** `Flutter` `Dart` `Firebase` `Riverpod` `HMAC-SHA256` `QR codes`
-
-[Main repository](https://github.com/lovnishverma/AMD-GatePass) · [Android showcase](https://github.com/lovnishverma/AMD-GatePass-Android) · [Google Play](https://play.google.com/store/apps/details?id=com.amd.gatepass) · [Web application](https://amd-gatepass.web.app)
-
----
+<details>
+<summary><strong>Generative AI and machine learning</strong></summary>
 
 ### TalentIQ — Resume Extraction and Candidate Screening
 
@@ -369,7 +469,10 @@ The project combines model development, evaluation, and a Streamlit interface, w
 
 [Repository](https://github.com/lovnishverma/diabetes-streamlit) · [Live demo](https://lovnishverma-diabetes.hf.space)
 
----
+</details>
+
+<details>
+<summary><strong>Computer vision and edge AI</strong></summary>
 
 ### Jetson Face Attendance — Edge-Based Face Recognition
 
@@ -395,15 +498,16 @@ This application combines multi-face recognition with a seven-class emotion CNN.
 
 ### Brain Tumor Detection — MRI Image Classification
 
-This project applies a deep-learning image-classification workflow to MRI images and exposes the model through a Flask API. The repository describes a reported classification accuracy of **95%+**; that figure should be read in the context of the project's dataset and evaluation setup rather than as a general clinical-performance claim.
-
-The application connects the trained model to a backend service and uses MongoDB as part of its application stack.
+This project uses a pre-trained CNN to classify uploaded MRI images, served through a Flask application that stores results in MongoDB for review. The dataset and training notebook are linked from the project. It is a learning demonstration, not a diagnostic tool.
 
 **Technologies:** `Python` `TensorFlow` `Flask` `MongoDB`
 
 [Repository](https://github.com/lovnishverma/huggingface-Braintumor-Flask) · [Live demo](https://lovnishverma-braintumor.hf.space)
 
----
+</details>
+
+<details>
+<summary><strong>IoT and embedded</strong></summary>
 
 ### NIELIT Smart Lab — IoT Appliance Monitoring and Control
 
@@ -415,7 +519,10 @@ The project demonstrates a small connected-device workflow combining sensor read
 
 [Repository](https://github.com/lovnishverma/nielit-smartlab)
 
----
+</details>
+
+<details>
+<summary><strong>Blockchain and web platforms</strong></summary>
 
 ### CertiChain — Blockchain-Based Certificate Verification
 
@@ -455,7 +562,10 @@ JustBuying.in is a custom-themed WooCommerce storefront built on WordPress and M
 
 [Repository](https://github.com/lovnishverma/justbuying)
 
----
+</details>
+
+<details>
+<summary><strong>Teaching and open learning resources</strong></summary>
 
 ### Teaching and Open Learning Resources
 
@@ -464,7 +574,7 @@ Alongside application development, I have created learning resources for program
 - **Python-Getting-Started:** a collection of **50+ Jupyter notebooks** covering Python programming, machine learning, computer vision, and natural language processing. [Open repository](https://github.com/lovnishverma/Python-Getting-Started)
 - **Slidespptspdfs:** lecture decks, lab manuals, workshop slides, and other teaching resources. [Open repository](https://github.com/lovnishverma/Slidespptspdfs)
 
----
+</details>
 
 <a id="research--publications"></a>
 
@@ -497,7 +607,8 @@ I have worked on research spanning AI/ML applications, computer vision, blockcha
 - **Venue:** NICEDT-2027.
 - **Presentation status:** Provisionally accepted for oral presentation.
 - **Proceedings note:** Proceedings may be considered for Springer Lecture Notes in Networks and Systems (LNNS). This is a consideration pathway, not a statement that the work has already appeared in Springer proceedings.
-- **Research focus:** reducing unnecessary vision-language inference in live assistive camera systems by using a reference-anchored, priority-weighted scene-change gate.
+- **Authors:** Lovnish Verma, Prateek Dhar Dwivedi, Anita Budhiraja, Sarwan Singh.
+- **Research focus:** how much scene-change gating an assistive vision-language system needs, comparing a multi-factor gate with simpler baselines.
 
 [Project repository](https://github.com/lovnishverma/sightline) · [Zenodo record / DOI](https://doi.org/10.5281/zenodo.25022718)
 
@@ -515,6 +626,7 @@ I have worked on research spanning AI/ML applications, computer vision, blockcha
 
 - **Publication venue:** International Journal of Digital Technologies (IJDT), NIELIT.
 - **Status:** Published.
+- **Research focus:** explainability of AI methods applied to web and text mining.
 
 [Read the article](https://journal.nielit.edu.in/index.php/01/article/view/135)
 
@@ -522,6 +634,7 @@ I have worked on research spanning AI/ML applications, computer vision, blockcha
 
 - **Publication type:** Springer book chapter.
 - **Status:** Published.
+- **Research area:** artificial intelligence, machine learning and big data analytics.
 
 [Read the chapter](https://link.springer.com/chapter/10.1007/978-981-96-9935-3_32) · [DOI: 10.1007/978-981-96-9935-3_32](https://doi.org/10.1007/978-981-96-9935-3_32)
 
@@ -616,76 +729,25 @@ Worked on early-stage applied AI/ML projects and learned to connect model develo
 
 ## Technical capabilities
 
-The technologies below are selected from tools used in projects, research, training material, or deployed applications. They are grouped by the type of engineering work they support rather than presented as an exhaustive list of every tool I have encountered.
+Tools used in projects, research or training material, mapped to where each was applied. Listing a tool means I have used it in that work, not that my depth is equal across all of them.
 
-### Programming and application development
-
-- **Languages:** Python, PHP, JavaScript, C, C++, Dart, SQL.
-- **Backend frameworks:** Django, Flask, PHP application development.
-- **Frontend and application interfaces:** HTML, CSS, JavaScript, Bootstrap, Streamlit, Gradio.
-- **Mobile and commerce platforms:** Flutter, WordPress, WooCommerce.
-
-These technologies have been used to build database-backed web applications, administrative portals, automation systems, model-serving interfaces, mobile applications, and e-commerce workflows.
-
-### Artificial intelligence and machine learning
-
-- **Frameworks and libraries:** PyTorch, TensorFlow, Keras, scikit-learn.
-- **Data processing:** NumPy, pandas.
-- **Model development and interpretation:** XGBoost, stacked ensembles, SHAP.
-- **Application integration:** Flask APIs, Django applications, Streamlit interfaces, and Gradio demos.
-
-Project examples include the Diabetes Risk Predictor, Brain Tumor Detection, Face and Emotion Attendance, and machine-learning components developed during applied AI/ML work at NIELIT Ropar.
-
-### Generative AI, language models, and semantic search
-
-- **Model ecosystem:** Hugging Face and Llama-family models.
-- **Fine-tuning:** LoRA-based adaptation of Llama 3.2 1B.
-- **Hosted model APIs:** Gemini API.
-- **Text representations:** Sentence-Transformers and semantic embeddings.
-- **Application patterns:** domain-grounded assistants, semantic search, model-assisted resume screening, and retrieval-oriented workflows.
-
-Project examples include the NIELIT AI Assistant, TalentIQ, and the Book Recommender.
-
-### Computer vision and edge AI
-
-- **Computer vision:** OpenCV, YOLOv8, Florence-2.
-- **Model execution and acceleration:** PyTorch, Dlib, CUDA.
-- **Edge hardware:** NVIDIA Jetson Nano and Jetson Orin.
-- **Application areas:** object detection, face recognition, image classification, assistive vision-language systems, and camera-based analytics.
-
-Project examples include SightLine, SmartLane AI, Jetson Face Attendance, Face and Emotion Attendance, and Brain Tumor Detection.
-
-### Databases and data persistence
-
-- **Relational and embedded databases:** MySQL, SQLite.
-- **Document and application data:** MongoDB, Firebase.
-- **Data access and processing:** PDO, SQL queries, pandas, and application-side reconciliation workflows.
-
-These technologies have been used in institutional portals, gate-pass workflows, IoT projects, e-commerce systems, and certificate automation.
-
-### Cloud, deployment, and developer tooling
-
-- **Version control and collaboration:** Git, GitHub.
-- **Automation:** GitHub Actions.
-- **Operating systems and environments:** Linux.
-- **Application hosting and demos:** Hugging Face Spaces, Firebase Hosting, Render.
-
-I use these tools to maintain repositories, publish application demonstrations, automate selected repository workflows, and make project implementations accessible for review.
-
-### IoT and embedded systems
-
-- **Embedded development:** Arduino and C++.
-- **Microcontrollers and connected devices:** ESP8266.
-- **Device workflows:** sensor monitoring, REST-based communication, and OTA firmware updates.
-
-The NIELIT Smart Lab project is an example of this work, combining appliance control, DHT11-based environmental readings, and firmware updates.
-
-### Blockchain and decentralised identity
-
-- **Smart-contract and blockchain tooling:** Solidity, Ethereum, Web3.js.
-- **Concepts explored:** certificate issuance and verification, revocation, and decentralised identifiers (DIDs).
-
-This area is represented by the CertiChain project and research on DID-based accountability for resource-constrained IoT devices.
+| Domain | Technologies | Applied in |
+| :-- | :-- | :-- |
+| **Programming languages** | Python, PHP, JavaScript, C/C++, Dart, SQL, Solidity | [Mission RAFTAAR](#mission-raftaar), [AMD GatePass](#gatepass), [CertiChain](https://github.com/lovnishverma/CertiChain) |
+| **AI and machine learning** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, SHAP | [Diabetes predictor](https://github.com/lovnishverma/diabetes-streamlit), [Brain tumor](https://github.com/lovnishverma/huggingface-Braintumor-Flask) |
+| **Generative AI and LLM engineering** | Llama 3.2, LoRA, Unsloth, GGUF, llama.cpp, Gemini API, RAG | [NIELIT AI Assistant](#nielit-assistant), [TalentIQ](https://github.com/lovnishverma/ResumeDataExtractor) |
+| **Natural language processing** | Sentence-Transformers, semantic embeddings, similarity search | [Book Recommender](https://github.com/lovnishverma/Book-Recommendations) |
+| **Computer vision** | OpenCV, YOLOv8, Florence-2, Dlib | [SightLine](#sightline), [SmartLane AI](#smartlane), [Emotion attendance](https://github.com/lovnishverma/facial-sentiment-analysed-ai-attendance-tracker) |
+| **Edge AI and NVIDIA Jetson** | Jetson Nano and Orin, CUDA | [Jetson attendance](https://github.com/lovnishverma/FaceRecognition-Attendance) |
+| **Backend engineering** | PHP 8, Django, Flask, REST APIs, role-based access, CSRF protection | [Mission RAFTAAR](#mission-raftaar), [Certificate automation](#certificates) |
+| **Full-stack web** | HTML, CSS, JavaScript, Bootstrap, PWA, WordPress, WooCommerce, Streamlit, Gradio | [Mission RAFTAAR](#mission-raftaar), [G.K. Almirah](https://github.com/lovnishverma/gkalmirah) |
+| **Mobile** | Flutter, Dart, Riverpod | [AMD GatePass](#gatepass) |
+| **Database engineering** | MySQL, SQLite, MongoDB, Firebase/Firestore, indexing, bulk hydration | [Mission RAFTAAR](#mission-raftaar), [AMD GatePass](#gatepass) |
+| **Cloud and deployment** | Hugging Face Spaces, Firebase Hosting, Cloud Functions, Render | [NIELIT AI Assistant](#nielit-assistant), [AMD GatePass](#gatepass) |
+| **DevOps and version control** | Git, GitHub Actions, Linux | [Profile workflows](./.github/workflows) |
+| **IoT and embedded** | ESP8266, Arduino, DHT11, OTA updates | [Smart Lab](https://github.com/lovnishverma/nielit-smartlab) |
+| **Blockchain and decentralized identity** | Ethereum, Solidity, Web3.js, DIDs | [CertiChain](https://github.com/lovnishverma/CertiChain), [DID paper](#research--publications) |
+| **Data analysis and visualisation** | NumPy, pandas, dashboards, reporting | [SmartLane AI](#smartlane), [Certificate automation](#certificates) |
 
 ---
 
@@ -754,7 +816,7 @@ I use GitHub to maintain project repositories, share selected implementations an
   <a href="https://github.com/lovnishverma">GitHub profile</a>
 </p>
 
-<sub>Statistics are generated by the repository's scheduled [GitHub Actions workflow](./.github/workflows/metrics.yml). The contribution animation is generated by [snake.yml](./.github/workflows/snake.yml). These visuals depend on the referenced assets and workflows being present in the profile repository.</sub>
+<sub>Statistics are generated by the repository's scheduled <a href="./.github/workflows/metrics.yml">metrics workflow</a>. The contribution animation is generated by <a href="./.github/workflows/snake.yml">snake.yml</a>.</sub>
 
 ---
 
@@ -774,6 +836,7 @@ You can reach me through any of the channels below:
 
 - **Email:** [princelv84@gmail.com](mailto:princelv84@gmail.com)
 - **Portfolio:** [www.lovnishverma.in](https://www.lovnishverma.in)
+- **GitHub:** [github.com/lovnishverma](https://github.com/lovnishverma)
 - **LinkedIn:** [linkedin.com/in/lovnishverma](https://www.linkedin.com/in/lovnishverma)
 - **Google Scholar:** [Research profile](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en)
 - **ORCID:** [0009-0009-3992-030X](https://orcid.org/0009-0009-3992-030X)
