@@ -114,8 +114,8 @@ class LovnishVerma:
         }
         self.impact = {
             "mission_raftaar": "425 govt schools across 23 Punjab districts (2L+ students)",
-            "students_trained": 800,
-            "govt_officials_trained": 400,
+            "students_trained": "1500+",
+            "govt_officials_trained": "1000+",
             "research_papers": "4 published | 1 accepted | 1 provisionally accepted",
             "hackathon_rank": "2nd Runner-Up, Paranox 2.0 (1,552 teams)"
         }
@@ -379,7 +379,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 *Dec 2024 – Nov 2026*
 - Engineered Mission RAFTAAR, FutureSkills PRIME automation and the institutional AI assistant
 - Built REST APIs to integrate machine learning models into production workflows
-- Trained **800+ students** and **400+ government officials** in AI/ML and Data Science
+- Trained **1,500+ students** and **1,000+ government officials** in AI/ML and Data Science
 
 ### Software Developer · Smiling Walls, Chandigarh
 *Nov 2023 – Aug 2024*
