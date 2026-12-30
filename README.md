@@ -53,9 +53,29 @@
   <img src="https://img.shields.io/badge/Location-Ropar%20%2F%20Chandigarh%2C%20India-00D9FF?style=flat-square&labelColor=0A0A0A" alt="Location" />
 </p>
 
+<!-- Quick Navigation -->
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#research">Research</a> ·
+  <a href="#experience">Experience</a> ·
+  <a href="#awards">Awards</a> ·
+  <a href="#analytics">Analytics</a> ·
+  <a href="#contact">Contact</a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
+  <img src="./assets/now-dark.svg" width="100%" alt="Current role at IIT Ropar, active research and specialisation" />
+</picture>
+
 </div>
 
 ---
+
+<a id="about"></a>
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> About Me
 
@@ -119,6 +139,8 @@ class LovnishVerma:
 ```
 
 ---
+
+<a id="tech-stack"></a>
 
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35"> Technical Architecture
 
@@ -199,9 +221,27 @@ class LovnishVerma:
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dashboard.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/impact-dashboard-light.svg" />
+    <img src="./assets/impact-dashboard.svg" width="100%" alt="Engineering impact dashboard" />
+  </picture>
+</p>
+
+<a id="projects"></a>
+
 ## <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="32"> Featured Projects
 
 ### 🎓 Mission RAFTAAR: Statewide EdTech & LMS Portal
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-raftaar.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mission-raftaar-light.svg" />
+    <img src="./assets/mission-raftaar.svg" width="100%" alt="Mission RAFTAAR statewide EdTech and LMS architecture" />
+  </picture>
+</p>
 
 A live learning platform for **425 government schools across all 23 Punjab districts (2L+ students)**, implemented by NIELIT Ropar for the Department of School Education, Government of Punjab.
 
@@ -212,6 +252,14 @@ A live learning platform for **425 government schools across all 23 Punjab distr
 [🌐 Live Portal](https://missionraftaar.org/) · [📂 Showcase](https://github.com/lovnishverma/mission-raftaar-portal-showcase)
 
 ### 👓 SightLine: Assistive Vision-Language Gating
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sightline.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sightline-light.svg" />
+    <img src="./assets/sightline.svg" width="100%" alt="SightLine assistive vision-language gating overview" />
+  </picture>
+</p>
 
 Research on when a camera-based assistant for blind and low-vision users actually needs to run its vision-language model.
 
@@ -286,6 +334,8 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
+<a id="research"></a>
+
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="40"> Research & Publications
 
 <div align="center">
@@ -316,6 +366,8 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
+<a id="experience"></a>
+
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="40"> Experience
 
 ### System and Test Engineer · IIT Ropar
@@ -341,7 +393,9 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> Awards, Certifications & Education
+<a id="awards"></a>
+
+## <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="35"> Awards, Certifications & Education
 
 - 🥉 **2nd Runner-Up**, Team Source Code, Paranox 2.0 (1,552 teams), and **Judge**, NIELIT Ropar (NSOC) · Nov 2025 – Apr 2026 · [Verify](https://paranox.techxninjas.com/result)
 - 🏅 **Top 22 Finalist**, SightLine, [Unleash LLM Innovation Challenge – Edition 2](https://unleashllm.in/#story/e2-sightline)
@@ -375,7 +429,9 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> GitHub Analytics
+<a id="analytics"></a>
+
+## <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="35"> GitHub Analytics
 
 <div align="center">
 
@@ -403,6 +459,8 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 </div>
 
 ---
+
+<a id="contact"></a>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> Let's Build Together
 
@@ -450,7 +508,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 <br/>
 
-**📧 Email**: [princelv84@gmail.com](mailto:princelv84@gmail.com) &nbsp;|&nbsp; **📞 Phone**: +91-8894869371 &nbsp;|&nbsp; **📍** Ropar / Chandigarh, Punjab, India 🇮🇳
+**📧 Email**: [princelv84@gmail.com](mailto:princelv84@gmail.com) &nbsp;|&nbsp; **📍** Ropar / Chandigarh, Punjab, India 🇮🇳
 
 <br/>
 
