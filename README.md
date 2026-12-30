@@ -54,6 +54,7 @@ A live learning platform for **425 government schools across all 23 Punjab distr
 
 Research on when a camera-based assistant for blind and low-vision users actually needs to run its vision-language model.
 
+- 🏅 **Top 22 finalist**, [Unleash LLM Innovation Challenge – Edition 2](https://unleashllm.in/#story/e2-sightline)
 - Evaluated on 328 public videos
 - Simpler baselines outperformed the multi-factor gate, and the study reports this openly
 - `Python` `PyTorch` `Florence-2` `OpenCV` `Gradio`
@@ -172,6 +173,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 ## 🏆 Awards and certifications
 
 - 🥉 **2nd Runner-Up**, Paranox 2.0 (1,552 teams), and **Judge**, NIELIT Ropar (NSOC) · Nov 2025 – Apr 2026 · [Verify](https://paranox.techxninjas.com/result)
+- 🏅 **Top 22 Finalist**, SightLine, [Unleash LLM Innovation Challenge – Edition 2](https://unleashllm.in/#story/e2-sightline)
 - ⚖️ **Evaluator (National Screening)**, Smart India Hackathon 2025 (AICTE) · Dec 2025 · [Verify](https://sih.gov.in/download/?cid=eb9a7be38fbea62d649f6a26f94d6192)
 
 <details>
