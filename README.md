@@ -3,15 +3,15 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,30:111111,70:0D1117,100:161B22&height=280&section=header&text=Lovnish%20Verma&fontSize=65&fontColor=00D9FF&animation=fadeIn&fontAlignY=35&desc=System%20Engineer%20%40%20IIT%20Ropar%20%7C%20Applied%20AI%2FML%20%7C%20Full-Stack%20Engineer&descAlign=center&descAlignY=58&descSize=18&font=Fira%20Code" alt="Lovnish Verma — System Engineer at IIT Ropar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,30:111111,70:0D1117,100:161B22&height=280&section=header&text=Lovnish%20Verma&fontSize=65&fontColor=00D9FF&animation=fadeIn&fontAlignY=35&desc=System%20and%20Test%20Engineer%20%40%20IIT%20Ropar%20%7C%20Applied%20AI%2FML%20%7C%20Full-Stack%20Engineer&descAlign=center&descAlignY=58&descSize=18&font=Fira%20Code" alt="Lovnish Verma — System and Test Engineer at IIT Ropar" />
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=800&color=00D9FF&center=true&vCenter=true&width=1000&height=70&lines=System+Engineer+%40+IIT+Ropar;Applied+AI%2FML+%26+Full-Stack+Engineer;6+Peer-Reviewed+%26+Accepted+Publications;GenAI+%7C+Computer+Vision+%7C+Edge+to+Cloud;Building+Software+That+Real+People+Use" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=800&color=00D9FF&center=true&vCenter=true&width=1000&height=70&lines=System+and+Test+Engineer+%40+IIT+Ropar;Applied+AI%2FML+%26+Full-Stack+Engineer;6+Peer-Reviewed+%26+Accepted+Publications;GenAI+%7C+Computer+Vision+%7C+Edge+to+Cloud;Building+Software+That+Real+People+Use" alt="Typing animation" />
 
 <br/>
 
 <!-- Role & Impact Badges -->
-<img src="https://img.shields.io/badge/System%20Engineer-IIT%20Ropar-00D9FF?style=for-the-badge&logo=ai&logoColor=black&labelColor=0A0A0A" alt="System Engineer at IIT Ropar" />
+<img src="https://img.shields.io/badge/System%20and%20Test%20Engineer-IIT%20Ropar-00D9FF?style=for-the-badge&logo=ai&logoColor=black&labelColor=0A0A0A" alt="System and Test Engineer at IIT Ropar" />
 <img src="https://img.shields.io/badge/Ex--NIELIT%20Ropar-Project%20Engineer%20(AI%2FML)-FF6B35?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0A0A0A" alt="Ex-Project Engineer AI/ML at NIELIT Ropar" />
 <img src="https://img.shields.io/badge/Publications-6%20Research%20Papers-6A0DAD?style=for-the-badge&logo=academia&logoColor=white&labelColor=0A0A0A" alt="6 Research Papers" />
 
@@ -62,7 +62,7 @@
 ```python
 class LovnishVerma:
     def __init__(self):
-        self.role = "System Engineer"
+        self.role = "System and Test Engineer"
         self.organization = "IIT Ropar, Punjab, India"
         self.previous = "Project Engineer (AI/ML) @ NIELIT Ropar (2024–2026)"
         self.domain = [
@@ -302,7 +302,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ## 💼 Experience
 
-### System Engineer · IIT Ropar
+### System and Test Engineer · IIT Ropar
 *Dec 2026 – Present*
 - Developing, maintaining and testing institutional software systems, including AIMS portal development
 - Validation, debugging and technical documentation
