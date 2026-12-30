@@ -328,6 +328,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 | [Book Recommender](https://github.com/lovnishverma/Book-Recommendations) | Semantic book search using Sentence Transformers |
 | [Jetson Face Attendance](https://github.com/lovnishverma/FaceRecognition-Attendance) | CUDA-accelerated face recognition on Jetson |
 | [CertiChain](https://github.com/lovnishverma/CertiChain) | Ethereum-based certificate verification |
+| [FutureSkills PRIME](https://github.com/lovnishverma/futureskillsprime) | GovTech portal for MeitY's FutureSkills PRIME skilling programme ([Live](https://futureskillsprime.onrender.com)) |
 | [Python-Getting-Started](https://github.com/lovnishverma/Python-Getting-Started) | Python, data and ML teaching notebooks |
 
 </details>
