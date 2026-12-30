@@ -525,7 +525,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 <br/>
 
-<sub>Personal portfolio, not sponsored or endorsed by any employer. · <a href="#top">Back to top ↑</a></sub>
+<sub>Personal portfolio, not sponsored or endorsed by any employer. <br/> <a href="#top">Back to top ↑</a></sub>
 
 <!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,30:111111,70:0D1117,100:161B22&height=140&section=footer&text=Research%20%7C%20Engineer%20%7C%20Deploy%20%7C%20Scale&fontSize=18&fontColor=00D9FF&animation=fadeIn" alt="Footer banner" />
