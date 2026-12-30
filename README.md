@@ -18,9 +18,6 @@
 [![Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/LovnishVerma)
 
-![Schools](https://img.shields.io/badge/425%20Schools-23%20Districts-2563EB?style=flat-square)
-![Trained](https://img.shields.io/badge/Trained-800%2B%20Students%20%7C%20400%2B%20Officials-0891B2?style=flat-square)
-![Research](https://img.shields.io/badge/Research-4%20Published%20%7C%201%20Accepted%20%7C%201%20Provisional-7C3AED?style=flat-square)
 
 </div>
 
