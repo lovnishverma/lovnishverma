@@ -316,7 +316,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
-## 💼 Experience
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Experience" width="36" height="36" /> Experience
 
 ### System and Test Engineer · IIT Ropar
 *Dec 2026 – Present*
