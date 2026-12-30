@@ -79,7 +79,13 @@ class LovnishVerma:
         ]
         self.tech_stack = {
             "ml_frameworks": ["PyTorch", "TensorFlow", "Keras", "Scikit-learn", "XGBoost"],
-            "llm_stack": ["HuggingFace", "Transformers", "LoRA/QLoRA", "LangChain", "RAG", "VLMs"],
+            "llm_stack": [
+                "HuggingFace", "Transformers", "LLaMA", "BERT", "GPT", "Mistral",
+                "LoRA/QLoRA", "Fine-Tuning", "LangChain", "LangGraph", "RAG",
+                "vLLM", "Ollama", "LlamaIndex", "FAISS", "ChromaDB",
+                "VLMs", "Multimodal AI", "AI Agents", "Prompt Engineering",
+                "GGUF/GPTQ/AWQ"
+            ],
             "cv_tools": ["YOLOv8", "Florence-2", "OpenCV", "Dlib"],
             "web_mobile": ["PHP 8", "Django", "Flask", "FastAPI", "React", "Next.js", "Node.js", "Flutter"],
             "databases": ["MySQL", "PostgreSQL", "MongoDB", "Redis", "SQLite", "ChromaDB", "Firestore"],
@@ -131,14 +137,24 @@ class LovnishVerma:
 
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> Generative AI & LLMs
 <p align="left">
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" />
-  <img src="https://img.shields.io/badge/LlamaIndex-000000?style=flat-square&logo=llamaindex&logoColor=white&labelColor=0A0A0A" />
-  <img src="https://img.shields.io/badge/Transformers-FF6B35?style=flat-square&logo=huggingface&logoColor=white&labelColor=0A0A0A" />
-  <img src="https://img.shields.io/badge/RAG%20Pipelines-6A0DAD?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Transformers%20(LLaMA%2C%20BERT%2C%20GPT)-FF6B35?style=flat-square&logo=huggingface&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Mistral-F7D046?style=flat-square&logo=mistralai&logoColor=black&labelColor=0A0A0A" />
   <img src="https://img.shields.io/badge/LoRA%2FQLoRA-0057A8?style=flat-square&logo=weightsandbiases&logoColor=white&labelColor=0A0A0A" />
-  <img src="https://img.shields.io/badge/VLMs%20%26%20Florence--2-8E24AA?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0A" />
-  <img src="https://img.shields.io/badge/GGUF%20%2F%20llama.cpp-412991?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Fine--Tuning-00A86B?style=flat-square&logo=pytorch&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LangGraph-0D9488?style=flat-square&logo=langchain&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/RAG-6A0DAD?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/vLLM-4F46E5?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Ollama-FFFFFF?style=flat-square&logo=ollama&logoColor=black&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/LlamaIndex-000000?style=flat-square&logo=llamaindex&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/ChromaDB-1A1A1A?style=flat-square&logo=chromadb&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/VLMs-8E24AA?style=flat-square&logo=python&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Multimodal%20AI-00D9FF?style=flat-square&logo=google&logoColor=black&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/AI%20Agents-EA580C?style=flat-square&logo=anthropic&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-2563EB?style=flat-square&logo=openai&logoColor=white&labelColor=0A0A0A" />
+  <img src="https://img.shields.io/badge/Quantization%20(GGUF%2C%20GPTQ%2C%20AWQ)-412991?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0A0A0A" />
 </p>
 
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> Full-Stack & Mobile Development
