@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,30:111111,70:0D1117,100:161B22&height=280&section=header&text=Lovnish%20Verma&fontSize=65&fontColor=00D9FF&animation=fadeIn&fontAlignY=35&desc=System%20Engineer%20%40%20IIT%20Ropar%20%7C%20Applied%20AI%2FML%20%26%20Full-Stack%20Engineer&descAlign=center&descAlignY=58&descSize=18&font=Fira%20Code" alt="Lovnish Verma — System Engineer at IIT Ropar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,30:111111,70:0D1117,100:161B22&height=280&section=header&text=Lovnish%20Verma&fontSize=65&fontColor=00D9FF&animation=fadeIn&fontAlignY=35&desc=System%20Engineer%20%40%20IIT%20Ropar%20%7C%20Applied%20AI%2FML%20%7C%20Full-Stack%20Engineer&descAlign=center&descAlignY=58&descSize=18&font=Fira%20Code" alt="Lovnish Verma — System Engineer at IIT Ropar" />
 
 <!-- Typing Animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=800&color=00D9FF&center=true&vCenter=true&width=1000&height=70&lines=System+Engineer+%40+IIT+Ropar;Applied+AI%2FML+%26+Full-Stack+Engineer;6+Peer-Reviewed+%26+Accepted+Publications;GenAI+%7C+Computer+Vision+%7C+Edge+to+Cloud;Building+Software+That+Real+People+Use" alt="Typing animation" />
