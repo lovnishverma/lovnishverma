@@ -71,6 +71,16 @@ A small language model adapted to answer questions about the institute.
 
 [💬 Live demo](https://lovnishverma-nielit-assistant.hf.space/) · [📂 Code](https://github.com/lovnishverma/NIELIT-Assistant)
 
+### 🚦 SmartLane AI: Intelligent Traffic Signal Management
+
+🥉 **2nd Runner-Up, Paranox 2.0 National Hackathon** (1,552 teams), as **Team Source Code** with Chandan, Prateek Dhar Dwivedi and Aman Choudhary.
+
+- YOLOv8 vehicle counts set signal priority across four approaches
+- Emergency-vehicle detection extends the green phase
+- `Python` `YOLOv8` `OpenCV` `CNN` `Streamlit`
+
+[🏆 Official results](https://paranox.techxninjas.com/result) · [💬 Live demo](https://paranox-sourcecode.hf.space) · [📂 Code](https://github.com/lovnishverma/SMARTLANE-AI)
+
 ### 📜 MeitY Certificate and Scorecard Automation
 
 A document pipeline for MeitY / NASSCOM FutureSkills PRIME cohorts that cut processing from **days to minutes**.
@@ -105,7 +115,6 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 | Project | Description |
 | :-- | :-- |
-| [SmartLane AI](https://github.com/lovnishverma/SMARTLANE-AI) | YOLOv8 traffic signal prototype; team project, 2nd runner-up at Paranox 2.0 |
 | [TalentIQ](https://github.com/lovnishverma/ResumeDataExtractor) | Resume parsing and Gemini-assisted candidate scoring |
 | [Book Recommender](https://github.com/lovnishverma/Book-Recommendations) | Semantic book search using Sentence Transformers |
 | [Jetson Face Attendance](https://github.com/lovnishverma/FaceRecognition-Attendance) | CUDA-accelerated face recognition on Jetson |
@@ -172,7 +181,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ## 🏆 Awards and certifications
 
-- 🥉 **2nd Runner-Up**, Paranox 2.0 (1,552 teams), and **Judge**, NIELIT Ropar (NSOC) · Nov 2025 – Apr 2026 · [Verify](https://paranox.techxninjas.com/result)
+- 🥉 **2nd Runner-Up**, Team Source Code, Paranox 2.0 (1,552 teams), and **Judge**, NIELIT Ropar (NSOC) · Nov 2025 – Apr 2026 · [Verify](https://paranox.techxninjas.com/result)
 - 🏅 **Top 22 Finalist**, SightLine, [Unleash LLM Innovation Challenge – Edition 2](https://unleashllm.in/#story/e2-sightline)
 - ⚖️ **Evaluator (National Screening)**, Smart India Hackathon 2025 (AICTE) · Dec 2025 · [Verify](https://sih.gov.in/download/?cid=eb9a7be38fbea62d649f6a26f94d6192)
 
