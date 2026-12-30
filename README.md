@@ -13,7 +13,7 @@
 **System Engineer @ IIT Ropar · Applied AI/ML & Full-Stack Engineer · Ex-NIELIT Ropar**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lovnishverma.in/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/lovnishverma)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://linkedin.com/in/lovnishverma)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princelv84@gmail.com)
 [![Scholar](https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/LovnishVerma)
@@ -175,7 +175,9 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 | 2024 | [Blockchain-Based Certificate Verification System: A Decentralized Approach](https://link.springer.com/chapter/10.1007/978-981-97-3601-0_36) | Springer LNNS, published |
 | 2024 | [IoT-Based Remote Control and Monitoring of Electrical Appliances](https://journal.nielit.edu.in/index.php/01/article/view/107) | IJDT, published |
 
-[Google Scholar](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-3992-030X) · [ResearchGate](https://www.researchgate.net/profile/Lovnish-Verma)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=shVaSG4AAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-3992-030X)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Lovnish-Verma)
 
 ---
 
@@ -195,7 +197,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 | [Introduction to Model Context Protocol](https://verify.skilljar.com/c/cd9kqy5jnuxz) | Anthropic | Jan 2026 |
 | [Fundamentals of MCP and AI Agents](https://huggingface.co/datasets/mcp-course/certificates/resolve/main/certificates/LovnishVerma/2025-11-04.png) | Hugging Face | Nov 2025 |
 | [AI on Jetson Nano](https://learn.nvidia.com/certificates?id=5W-iD39hSdWlLcmYM6vy-g) | NVIDIA | Jan 2025 |
-| Certified Master Trainer: Foundation of AI Technology | NIELIT Ropar | Apr 2026 |
+| [Certified Master Trainer: Foundation of AI Technology](https://admin.skillindiadigital.gov.in/documentverificationbyQR?content=P0NhbmRpZGF0ZSBOYW1lID0gTG92bmlzaCB2ZXJtYSYmQ2FuZGlkYXRlIElEID0gVFI2NzMyMDkmJlNlY3RvciBOYW1lID0gTmF0aW9uYWwgSW5zdGl0dXRlIG9mIEVsZWN0cm9uaWNzIGFuZCBJbmZvcm1hdGlvbiBUZWNobm9sb2d5IChOSUVMSVQpJiZRUCBOYW1lID0gRm91bmRhdGlvbiBvZiBBcnRpZmljaWFsIEludGVsbGlnZW5jZSBUZWNobm9sb2d5JiZRUCBDb2RlID0gTklFL1NTQy9OMTAxNyYmdmVyc2lvbiA9IDEuMCYmR3JhZGUgPSBCJiZWYWxpZCBUaWxsIERhdGUgPSAwMi8wNC8yMDI4JiZDYW5kaWRhdGUvQXBwbGljYW50IHR5cGUgPSBNYXN0ZXJUcmFpbmVyJiZEb2N1bWVudCA9IGNlcnRpZmljYXRl) | NIELIT Ropar | Apr 2026 |
 | [Python Developer (~300h) and Responsive Web Design](https://freecodecamp.org/certification/lovnish/python-v9) | freeCodeCamp | Feb – Apr 2026 |
 | [Python Essentials 1 & 2, Data Analytics Essentials](https://www.credly.com/badges/c18cb24d-cc2f-47e9-ae9a-67e2becb47a9/linked_in_profile) | Cisco Networking Academy | Jan – Jul 2026 |
 | [Human Research (CITI Program)](https://www.citiprogram.org/verify/?wf6af402d-c243-4605-955b-fde7f2b5392f-75206945) | MIT Affiliates | Feb 2026 |
@@ -246,7 +248,11 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 Open to collaboration on applied AI, computer vision, edge computing and full-stack engineering.
 
-[Email](mailto:princelv84@gmail.com) · [LinkedIn](https://linkedin.com/in/lovnishverma) · [Portfolio](https://lovnishverma.in/) · [Kaggle](https://kaggle.com/princelv84) · [Medium](https://lovnish.medium.com/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princelv84@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&logoColor=white)](https://linkedin.com/in/lovnishverma)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lovnishverma.in/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/princelv84)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://lovnish.medium.com/)
 
 <sub>Ropar / Chandigarh, India 🇮🇳 · Personal portfolio, not sponsored or endorsed by any employer.</sub>
 
