@@ -316,7 +316,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Experience" width="36" height="36" /> Experience
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="40"> Experience
 
 ### System and Test Engineer · IIT Ropar
 *Dec 2026 – Present*
@@ -341,7 +341,7 @@ A live WooCommerce store with automated GST invoicing, four-stage order tracking
 
 ---
 
-## 🏆 Awards, Certifications & Education
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> Awards, Certifications & Education
 
 - 🥉 **2nd Runner-Up**, Team Source Code, Paranox 2.0 (1,552 teams), and **Judge**, NIELIT Ropar (NSOC) · Nov 2025 – Apr 2026 · [Verify](https://paranox.techxninjas.com/result)
 - 🏅 **Top 22 Finalist**, SightLine, [Unleash LLM Innovation Challenge – Edition 2](https://unleashllm.in/#story/e2-sightline)
